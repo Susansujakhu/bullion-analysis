@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T03:38:23.660Z",
+  "generatedAt": "2026-12-02T06:10:14.422Z",
   "record": {
     "d": "2026-12-02",
-    "fetchedAt": "2026-12-02T03:38:23.650Z",
+    "fetchedAt": "2026-12-02T06:10:14.411Z",
     "spot": {
-      "xauUsdOz": 3574.99,
-      "xagUsdOz": 42.433,
-      "asOf": "2026-12-02T03:37:44Z",
+      "xauUsdOz": 3600.91,
+      "xagUsdOz": 43.127,
+      "asOf": "2026-12-02T06:09:44Z",
       "src": "gold-api.com (spot)"
     },
     "fx": {
@@ -18,13 +18,13 @@
     },
     "nepal": {
       "rates": {
-        "gold_chhapawal_10g": 209190,
-        "gold_chhapawal_tola": 244000,
-        "silver_10g": 2709,
-        "silver_tola": 3160
+        "gold_chhapawal_10g": 209450,
+        "gold_chhapawal_tola": 244300,
+        "silver_10g": 2718,
+        "silver_tola": 3170
       },
-      "asOf": "2026-12-01",
-      "staleDays": 1,
+      "asOf": "2026-12-02",
+      "staleDays": 0,
       "src": "FENEGOSIDA (fenegosida.org)"
     }
   }
