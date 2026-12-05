@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-04T17:26:27.823Z",
+  "generatedAt": "2026-12-05T13:53:30.485Z",
   "record": {
-    "d": "2026-12-04",
-    "fetchedAt": "2026-12-04T17:26:27.815Z",
+    "d": "2026-12-05",
+    "fetchedAt": "2026-12-05T13:53:30.476Z",
     "spot": {
-      "xauUsdOz": 3770.33,
-      "xagUsdOz": 46.397,
-      "asOf": "2026-12-04T17:26:15Z",
+      "xauUsdOz": 3795.15,
+      "xagUsdOz": 46.353,
+      "asOf": "2026-12-05T13:53:16Z",
       "src": "gold-api.com (spot)"
     },
     "fx": {
-      "usdNpr": 149.08,
-      "usdNprBuy": 148.48,
+      "usdNpr": 149.04,
+      "usdNprBuy": 148.44,
       "inrNpr": 1.6015,
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "src": "Nepal Rastra Bank (official)"
     },
     "nepal": {
@@ -24,7 +24,7 @@
         "silver_tola": 3275
       },
       "asOf": "2026-12-04",
-      "staleDays": 0,
+      "staleDays": 1,
       "src": "FENEGOSIDA (fenegosida.org)"
     }
   }
