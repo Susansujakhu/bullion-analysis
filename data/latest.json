@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T17:29:20.067Z",
+  "generatedAt": "2026-12-07T20:14:51.241Z",
   "record": {
-    "d": "2026-12-07",
-    "fetchedAt": "2026-12-07T17:29:20.057Z",
+    "d": "2026-12-08",
+    "fetchedAt": "2026-12-07T20:14:51.232Z",
     "spot": {
-      "xauUsdOz": 3753.36,
-      "xagUsdOz": 44.741,
-      "asOf": "2026-12-07T17:28:51Z",
+      "xauUsdOz": 3774.92,
+      "xagUsdOz": 45.2,
+      "asOf": "2026-12-07T20:14:23Z",
       "src": "gold-api.com (spot)"
     },
     "fx": {
@@ -24,7 +24,7 @@
         "silver_tola": 3350
       },
       "asOf": "2026-12-07",
-      "staleDays": 0,
+      "staleDays": 1,
       "src": "FENEGOSIDA (fenegosida.org)"
     }
   }
