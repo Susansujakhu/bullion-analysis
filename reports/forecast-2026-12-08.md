@@ -9,12 +9,12 @@
 | Now | NPR 2,54,600 | NPR 3,335 |
 | **Central, 5 sessions** | **NPR 2,55,322** | **NPR 3,254** |
 | Change | +0.28% | -2.44% |
-| 68% band | NPR 2,47,408 – NPR 2,67,500 | NPR 2,990 – NPR 3,522 |
+| 68% band | NPR 2,47,408 – NPR 2,67,501 | NPR 2,989 – NPR 3,523 |
 | Markup now | +20.8% | +32.5% |
 | Reversion half-life | 4.4 sessions | 1.9 sessions |
 | Stickiness (corr) | -0.514 | -0.653 |
-| World daily vol | 2.01% | 3.545% |
-| Combined 5-session sd | ±3.89% | ±6.09% |
+| World daily vol | 2.011% | 3.553% |
+| Combined 5-session sd | ±3.89% | ±6.11% |
 
 Silver's markup reverts roughly 2.3× faster than gold's, and silver is the more volatile metal by a wide margin. The two are not one asset with different price tags.
 
@@ -24,8 +24,8 @@ Silver's markup reverts roughly 2.3× faster than gold's, and silver is the more
 |---|---:|---:|
 | Now (2026-12-08) | NPR 2,54,600 | — |
 | **Central, 5 sessions out** | **NPR 2,55,322** | +0.28% |
-| 68% band | NPR 2,47,408 — NPR 2,67,500 | |
-| 95% band | NPR 2,34,383 — NPR 2,82,518 | |
+| 68% band | NPR 2,47,408 — NPR 2,67,501 | |
+| 95% band | NPR 2,34,381 — NPR 2,82,520 | |
 
 The markup is +20.77% against a trailing median of +21.40%; history says about 54% of that gap decays within 5 sessions (AR(1) φ=0.8557, half-life 4.4 sessions, R²=0.662). That decay is why the central case is not simply today's price.
 
@@ -57,7 +57,7 @@ The band uses empirical quantiles of this model's own past errors rather than a 
 
 | | |
 |---|---|
-| Last (2026-12-08) | $3,793 |
+| Last (2026-12-08) | $3,794 |
 | Trend | below its long-term average, short-term choppy |
 | 20 / 50 / 200-day average | $3,748 / $3,965 / $4,370 |
 | Distance from 50 / 200-day | -4.3% / -13.2% |
@@ -94,18 +94,18 @@ Deviation from each observation's own trailing median, in percentage points.
 |---|---:|---:|
 | Now (2026-12-08) | NPR 3,335 | — |
 | **Central, 5 sessions out** | **NPR 3,254** | -2.44% |
-| 68% band | NPR 2,990 — NPR 3,522 | |
-| 95% band | NPR 2,802 — NPR 3,728 | |
+| 68% band | NPR 2,989 — NPR 3,523 | |
+| 95% band | NPR 2,801 — NPR 3,730 | |
 
 The markup is +32.49% against a trailing median of +28.57%; history says about 83% of that gap decays within 5 sessions (AR(1) φ=0.6979, half-life 1.9 sessions, R²=0.365). That decay is why the central case is not simply today's price.
 
 | Band composition | |
 |---|---|
-| World price, 5-session sd | ±7.93% |
+| World price, 5-session sd | ±7.95% |
 | Markup reversion | -3.27pp |
 | Spot/markup correlation | -0.653 |
-| **Combined sd** | **±6.09%** |
-| Same, legs assumed independent | ±8.93% |
+| **Combined sd** | **±6.11%** |
+| Same, legs assumed independent | ±8.95% |
 
 Local prices are sticky: the markup absorbs about 0.89pp of every 1% world move in the opposite direction, narrowing the band by 31.8% and leaving the Nepali rate 23.1% less volatile than the world price itself.
 
@@ -127,12 +127,12 @@ The band uses empirical quantiles of this model's own past errors rather than a 
 
 | | |
 |---|---|
-| Last (2026-12-08) | $45.15 |
-| Trend | downtrend |
-| 20 / 50 / 200-day average | $45.24 / $51.79 / $65.53 |
-| Distance from 50 / 200-day | -12.8% / -31.1% |
-| RSI(14) | 44 (neutral) |
-| Realised vol, 30d / 90d | 3.54% / 2.76% |
+| Last (2026-12-08) | $45.35 |
+| Trend | below its long-term average, short-term choppy |
+| 20 / 50 / 200-day average | $45.25 / $51.79 / $65.54 |
+| Distance from 50 / 200-day | -12.4% / -30.8% |
+| RSI(14) | 45 (neutral) |
+| Realised vol, 30d / 90d | 3.55% / 2.76% |
 | Resistance above | $52.56, $60.02, $61.17 |
 | Support below | $40.05 |
 
@@ -167,6 +167,6 @@ Deviation from each observation's own trailing median, in percentage points.
 
 ---
 
-Generated 2026-12-08T17:07:41.158Z · horizon 5 sessions
+Generated 2026-12-08T19:06:47.874Z · horizon 5 sessions
 
 **Information only. Not investment advice.** This is a statistical description of published prices, not a recommendation to buy or sell anything. Dealer buy/sell spreads alone exceed most of the moves projected here, and bullion in Nepal is a hold-for-years asset rather than a weekly trade.
