@@ -9,11 +9,11 @@
 | Now | NPR 2,54,600 | NPR 3,335 |
 | **Central, 5 sessions** | **NPR 2,55,322** | **NPR 3,254** |
 | Change | +0.28% | -2.44% |
-| 68% band | NPR 2,47,408 – NPR 2,67,501 | NPR 2,989 – NPR 3,523 |
+| 68% band | NPR 2,47,410 – NPR 2,67,497 | NPR 2,989 – NPR 3,523 |
 | Markup now | +20.8% | +32.5% |
 | Reversion half-life | 4.4 sessions | 1.9 sessions |
 | Stickiness (corr) | -0.514 | -0.653 |
-| World daily vol | 2.011% | 3.553% |
+| World daily vol | 2.01% | 3.554% |
 | Combined 5-session sd | ±3.89% | ±6.11% |
 
 Silver's markup reverts roughly 2.3× faster than gold's, and silver is the more volatile metal by a wide margin. The two are not one asset with different price tags.
@@ -24,14 +24,14 @@ Silver's markup reverts roughly 2.3× faster than gold's, and silver is the more
 |---|---:|---:|
 | Now (2026-12-08) | NPR 2,54,600 | — |
 | **Central, 5 sessions out** | **NPR 2,55,322** | +0.28% |
-| 68% band | NPR 2,47,408 — NPR 2,67,501 | |
-| 95% band | NPR 2,34,381 — NPR 2,82,520 | |
+| 68% band | NPR 2,47,410 — NPR 2,67,497 | |
+| 95% band | NPR 2,34,387 — NPR 2,82,511 | |
 
 The markup is +20.77% against a trailing median of +21.40%; history says about 54% of that gap decays within 5 sessions (AR(1) φ=0.8557, half-life 4.4 sessions, R²=0.662). That decay is why the central case is not simply today's price.
 
 | Band composition | |
 |---|---|
-| World price, 5-session sd | ±4.5% |
+| World price, 5-session sd | ±4.49% |
 | Markup reversion | +0.34pp |
 | Spot/markup correlation | -0.514 |
 | **Combined sd** | **±3.89%** |
@@ -57,10 +57,10 @@ The band uses empirical quantiles of this model's own past errors rather than a 
 
 | | |
 |---|---|
-| Last (2026-12-08) | $3,794 |
+| Last (2026-12-08) | $3,790 |
 | Trend | below its long-term average, short-term choppy |
 | 20 / 50 / 200-day average | $3,748 / $3,965 / $4,370 |
-| Distance from 50 / 200-day | -4.3% / -13.2% |
+| Distance from 50 / 200-day | -4.4% / -13.3% |
 | RSI(14) | 48 (neutral) |
 | Realised vol, 30d / 90d | 2.01% / 1.58% |
 | Resistance above | $4,115, $4,152, $4,168 |
@@ -167,6 +167,6 @@ Deviation from each observation's own trailing median, in percentage points.
 
 ---
 
-Generated 2026-12-08T19:06:47.874Z · horizon 5 sessions
+Generated 2026-12-08T20:52:30.419Z · horizon 5 sessions
 
 **Information only. Not investment advice.** This is a statistical description of published prices, not a recommendation to buy or sell anything. Dealer buy/sell spreads alone exceed most of the moves projected here, and bullion in Nepal is a hold-for-years asset rather than a weekly trade.
