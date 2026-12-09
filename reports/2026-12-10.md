@@ -6,9 +6,9 @@
 
 | | |
 |---|---|
-| Gold | **$3,779.19 / troy oz** |
-| Silver | **$45.868 / troy oz** |
-| Gold:silver ratio | 82.39 |
+| Gold | **$3,728.58 / troy oz** |
+| Silver | **$44.912 / troy oz** |
+| Gold:silver ratio | 83.02 |
 | USD/NPR (NRB selling, 2026-12-08) | 148.67 |
 | INR/NPR | 1.6015 |
 
@@ -20,12 +20,12 @@ FENEGOSIDA last published on **2026-12-08**, 2 days ago. The indicated figure ca
 
 | | Per tola | Per 10 g |
 |---|---:|---:|
-| **Indicated now** | **NPR 2,54,461** | NPR 2,18,163 |
+| **Indicated now** | **NPR 2,51,053** | NPR 2,15,241 |
 | Last published (2026-12-08) | NPR 2,54,600 | NPR 2,18,280 |
 | World parity, same day | NPR 2,10,810 | — |
-| At the median markup instead | NPR 2,55,085 | — |
+| At the median markup instead | NPR 2,51,669 | — |
 
-**Expect the next print around -0.1%** against the last one (NPR -139 per tola), if the markup holds.
+**Expect the next print around -1.4%** against the last one (NPR -3,547 per tola), if the markup holds.
 
 | Markup | |
 |---|---|
@@ -39,13 +39,13 @@ FENEGOSIDA last published on **2026-12-08**, 2 days ago. The indicated figure ca
 
 | Step | Adds | Running total / tola |
 |---|---:|---:|
-| International value of 1 tola | — | NPR 2,10,695 |
-| Freight, insurance, bank commission | NPR 2,107 | NPR 2,12,802 |
-| Customs duty | NPR 9,331 | NPR 2,22,133 |
-| VAT @ 13% | NPR 28,877 | NPR 2,51,010 |
-| Dealer margin | NPR 7,530 | NPR 2,58,540 |
+| International value of 1 tola | — | NPR 2,07,873 |
+| Freight, insurance, bank commission | NPR 2,079 | NPR 2,09,952 |
+| Customs duty | NPR 9,331 | NPR 2,19,283 |
+| VAT @ 13% | NPR 28,507 | NPR 2,47,790 |
+| Dealer margin | NPR 7,434 | NPR 2,55,223 |
 
-Ladder total +22.71% against a markup measured at +20.77%.
+Ladder total +22.78% against a markup measured at +20.77%.
 </details>
 
 | Window | World price | USD/NPR | Nepali rate | Markup |
@@ -64,12 +64,12 @@ FENEGOSIDA last published on **2026-12-08**, 2 days ago. The indicated figure ca
 
 | | Per tola | Per 10 g |
 |---|---:|---:|
-| **Indicated now** | **NPR 3,388** | NPR 2,905 |
+| **Indicated now** | **NPR 3,317** | NPR 2,844 |
 | Last published (2026-12-08) | NPR 3,335 | NPR 2,859.5 |
 | World parity, same day | NPR 2,517 | — |
-| At the median markup instead | NPR 3,272 | — |
+| At the median markup instead | NPR 3,204 | — |
 
-**Expect the next print around +1.6%** against the last one (NPR 53 per tola), if the markup holds.
+**Expect the next print around -0.5%** against the last one (NPR -18 per tola), if the markup holds.
 
 | Markup | |
 |---|---|
@@ -83,13 +83,13 @@ FENEGOSIDA last published on **2026-12-08**, 2 days ago. The indicated figure ca
 
 | Step | Adds | Running total / tola |
 |---|---:|---:|
-| International value of 1 tola | — | NPR 2,557 |
-| Freight, insurance, bank commission | NPR 26 | NPR 2,583 |
-| Customs duty | NPR 315 | NPR 2,898 |
-| VAT @ 13% | NPR 377 | NPR 3,274 |
-| Dealer margin | NPR 98 | NPR 3,373 |
+| International value of 1 tola | — | NPR 2,504 |
+| Freight, insurance, bank commission | NPR 25 | NPR 2,529 |
+| Customs duty | NPR 315 | NPR 2,844 |
+| VAT @ 13% | NPR 370 | NPR 3,214 |
+| Dealer margin | NPR 96 | NPR 3,310 |
 
-Ladder total +31.89% against a markup measured at +32.49%.
+Ladder total +32.19% against a markup measured at +32.49%.
 
 **This ladder is calibrated, not independent.** Silver's duty was back-solved from observed prices rather than read from the Finance Act, so it describes the markup instead of confirming it.
 </details>
@@ -108,15 +108,15 @@ Over 1 month the Nepali silver rate moved -13.5%: -14.3% from the world price, -
 
 | | Now | Median | |
 |---|---:|---:|---|
-| World ratio | **82.39** | 67.18 | 94.7th percentile of 265 days |
+| World ratio | **83.02** | 67.18 | 95.1th percentile of 265 days |
 | Nepal ratio | **76.34** | 63.53 | published rates |
 
-Nepal's ratio sits **7.9% below** the world ratio, which means silver carries the heavier local markup of the two — it is relatively dearer here than gold is. One tola of gold buys 76.34 tola of silver in Kathmandu against 82.39 internationally.
+Nepal's ratio sits **8.8% below** the world ratio, which means silver carries the heavier local markup of the two — it is relatively dearer here than gold is. One tola of gold buys 76.34 tola of silver in Kathmandu against 83.02 internationally.
 
 The ratio is the standard bullion yardstick, and locally it carries extra information: the two metals do not attract the same markup, so the Nepali ratio drifts from the world one whenever one metal becomes relatively costlier to import than the other.
 
 ---
 
-Generated 2026-12-09T18:32:37.219Z · flags: silver-premium-high, nepal-market-closed
+Generated 2026-12-09T19:22:52.448Z · flags: silver-premium-high, nepal-market-closed
 
 Information only, not investment advice. Dealer buy/sell spreads are not reflected in any figure here.
