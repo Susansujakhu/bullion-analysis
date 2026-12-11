@@ -117,6 +117,6 @@ The ratio is the standard bullion yardstick, and locally it carries extra inform
 
 ---
 
-Generated 2026-12-11T22:21:11.904Z · flags: silver-premium-high, silver-reprice-pending, nepal-market-closed, nepal-data-stale
+Generated 2026-12-11T23:56:40.638Z · flags: silver-premium-high, silver-reprice-pending, nepal-market-closed, nepal-data-stale
 
 Information only, not investment advice. Dealer buy/sell spreads are not reflected in any figure here.
