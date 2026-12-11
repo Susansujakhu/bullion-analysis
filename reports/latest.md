@@ -6,10 +6,10 @@
 
 | | |
 |---|---|
-| Gold | **$3,675.38 / troy oz** |
-| Silver | **$42.982 / troy oz** |
+| Gold | **$3,662.6 / troy oz** |
+| Silver | **$42.831 / troy oz** |
 | Gold:silver ratio | 85.51 |
-| USD/NPR (NRB selling, 2026-12-09) | 148.36 |
+| USD/NPR (NRB selling, 2026-12-10) | 148.36 |
 | INR/NPR | 1.6015 |
 
 Sources: gold-api.com (spot); Nepal Rastra Bank (official).
@@ -20,12 +20,12 @@ FENEGOSIDA last published on **2026-12-08**, 3 days ago. The indicated figure ca
 
 | | Per tola | Per 10 g |
 |---|---:|---:|
-| **Indicated now** | **NPR 2,46,955** | NPR 2,11,728 |
+| **Indicated now** | **NPR 2,46,097** | NPR 2,10,992 |
 | Last published (2026-12-08) | NPR 2,54,600 | NPR 2,18,280 |
 | World parity, same day | NPR 2,10,810 | — |
-| At the median markup instead | NPR 2,47,561 | — |
+| At the median markup instead | NPR 2,46,700 | — |
 
-**Expect the next print around -3.0%** against the last one (NPR -7,645 per tola), if the markup holds.
+**Expect the next print around -3.3%** against the last one (NPR -8,503 per tola), if the markup holds.
 
 | Markup | |
 |---|---|
@@ -39,13 +39,13 @@ FENEGOSIDA last published on **2026-12-08**, 3 days ago. The indicated figure ca
 
 | Step | Adds | Running total / tola |
 |---|---:|---:|
-| International value of 1 tola | — | NPR 2,04,480 |
-| Freight, insurance, bank commission | NPR 2,045 | NPR 2,06,525 |
-| Customs duty | NPR 9,331 | NPR 2,15,856 |
-| VAT @ 13% | NPR 28,061 | NPR 2,43,917 |
-| Dealer margin | NPR 7,318 | NPR 2,51,234 |
+| International value of 1 tola | — | NPR 2,03,769 |
+| Freight, insurance, bank commission | NPR 2,038 | NPR 2,05,806 |
+| Customs duty | NPR 9,331 | NPR 2,15,137 |
+| VAT @ 13% | NPR 27,968 | NPR 2,43,105 |
+| Dealer margin | NPR 7,293 | NPR 2,50,399 |
 
-Ladder total +22.87% against a markup measured at +20.77%.
+Ladder total +22.88% against a markup measured at +20.77%.
 </details>
 
 | Window | World price | USD/NPR | Nepali rate | Markup |
@@ -64,12 +64,12 @@ FENEGOSIDA last published on **2026-12-08**, 3 days ago. The indicated figure ca
 
 | | Per tola | Per 10 g |
 |---|---:|---:|
-| **Indicated now** | **NPR 3,168** | NPR 2,716 |
+| **Indicated now** | **NPR 3,157** | NPR 2,707 |
 | Last published (2026-12-08) | NPR 3,335 | NPR 2,859.5 |
 | World parity, same day | NPR 2,517 | — |
-| At the median markup instead | NPR 3,060 | — |
+| At the median markup instead | NPR 3,049 | — |
 
-**Expect the next print around -5.0%** against the last one (NPR -167 per tola), if the markup holds.
+**Expect the next print around -5.3%** against the last one (NPR -178 per tola), if the markup holds.
 
 | Markup | |
 |---|---|
@@ -83,13 +83,13 @@ FENEGOSIDA last published on **2026-12-08**, 3 days ago. The indicated figure ca
 
 | Step | Adds | Running total / tola |
 |---|---:|---:|
-| International value of 1 tola | — | NPR 2,391 |
-| Freight, insurance, bank commission | NPR 24 | NPR 2,415 |
-| Customs duty | NPR 315 | NPR 2,730 |
-| VAT @ 13% | NPR 355 | NPR 3,085 |
-| Dealer margin | NPR 93 | NPR 3,178 |
+| International value of 1 tola | — | NPR 2,383 |
+| Freight, insurance, bank commission | NPR 24 | NPR 2,407 |
+| Customs duty | NPR 315 | NPR 2,722 |
+| VAT @ 13% | NPR 354 | NPR 3,075 |
+| Dealer margin | NPR 92 | NPR 3,168 |
 
-Ladder total +32.88% against a markup measured at +32.49%.
+Ladder total +32.94% against a markup measured at +32.49%.
 
 **This ladder is calibrated, not independent.** Silver's duty was back-solved from observed prices rather than read from the Finance Act, so it describes the markup instead of confirming it.
 </details>
@@ -117,6 +117,6 @@ The ratio is the standard bullion yardstick, and locally it carries extra inform
 
 ---
 
-Generated 2026-12-10T23:34:56.126Z · flags: reprice-pending, silver-premium-high, silver-reprice-pending, nepal-market-closed, nepal-data-stale
+Generated 2026-12-11T02:00:20.940Z · flags: reprice-pending, silver-premium-high, silver-reprice-pending, nepal-market-closed, nepal-data-stale
 
 Information only, not investment advice. Dealer buy/sell spreads are not reflected in any figure here.
