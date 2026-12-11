@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-11T02:00:20.940Z",
+  "generatedAt": "2026-12-11T21:32:04.979Z",
   "asOf": {
-    "record": "2026-12-11",
-    "spot": "2026-12-11T01:59:53Z",
+    "record": "2026-12-12",
+    "spot": "2026-12-11T21:31:55Z",
     "fx": "2026-12-10",
     "nepalMeasured": "2026-12-08",
-    "staleDays": 3,
+    "staleDays": 4,
     "isLive": false
   },
   "international": {
-    "goldUsdPerOz": 3662.6,
-    "silverUsdPerOz": 42.831,
-    "goldUsdPerGram": 117.76,
-    "silverUsdPerGram": 1.377,
+    "goldUsdPerOz": 3728.68,
+    "silverUsdPerOz": 43.756,
+    "goldUsdPerGram": 119.88,
+    "silverUsdPerGram": 1.407,
     "source": "gold-api.com (spot)"
   },
   "fx": {
@@ -26,47 +26,47 @@
     "gold": {
       "metal": "gold",
       "label": "Gold",
-      "spotUsdPerOz": 3662.6,
+      "spotUsdPerOz": 3728.68,
       "parity": {
-        "nprPerTola": 203769,
-        "nprPer10g": 174702,
-        "nprPerGram": 17470
+        "nprPerTola": 207445,
+        "nprPer10g": 177854,
+        "nprPerGram": 17785
       },
       "buildUp": {
         "steps": [
           {
             "key": "parity",
             "label": "International value of 1 tola",
-            "amount": 203769,
+            "amount": 207445,
             "add": null
           },
           {
             "key": "handling",
             "label": "Freight, insurance, bank commission",
-            "amount": 205806,
-            "add": 2038
+            "amount": 209520,
+            "add": 2074
           },
           {
             "key": "duty",
             "label": "Customs duty",
-            "amount": 215137,
+            "amount": 218851,
             "add": 9331
           },
           {
             "key": "vat",
             "label": "VAT @ 13%",
-            "amount": 243105,
-            "add": 27968
+            "amount": 247301,
+            "add": 28451
           },
           {
             "key": "margin",
             "label": "Dealer margin",
-            "amount": 250399,
-            "add": 7293
+            "amount": 254720,
+            "add": 7419
           }
         ],
-        "expectedRetailNprPerTola": 250399,
-        "impliedMarkupPct": 22.88,
+        "expectedRetailNprPerTola": 254720,
+        "impliedMarkupPct": 22.79,
         "calibrated": false,
         "assumptionsUnverified": [
           {
@@ -87,18 +87,18 @@
         ]
       },
       "indicated": {
-        "nprPerTola": 246097,
-        "nprPer10g": 210992,
-        "nprPerGram": 21099,
-        "atMedianPremiumNprPerTola": 246700,
+        "nprPerTola": 250537,
+        "nprPer10g": 214798,
+        "nprPerGram": 21480,
+        "atMedianPremiumNprPerTola": 251151,
         "usingPremiumPct": 20.77,
         "lastPublishedNprPerTola": 254600,
-        "repriceGapPct": -3.34,
-        "repriceGapNpr": -8503
+        "repriceGapPct": -1.6,
+        "repriceGapNpr": -4063
       },
       "measured": {
         "date": "2026-12-08",
-        "staleDays": 3,
+        "staleDays": 4,
         "isLive": false,
         "actualNprPerTola": 254600,
         "actualNprPer10g": 218280,
@@ -111,7 +111,7 @@
         "meanPct": 21.09,
         "medianPct": 21.07,
         "sdPct": 1.65,
-        "vsExpectedRetailPct": 1.68,
+        "vsExpectedRetailPct": -0.05,
         "regimeShift": {
           "date": "2026-06-01",
           "stepPp": 9.4,
@@ -2344,47 +2344,47 @@
     "silver": {
       "metal": "silver",
       "label": "Silver",
-      "spotUsdPerOz": 42.831,
+      "spotUsdPerOz": 43.756,
       "parity": {
-        "nprPerTola": 2383,
-        "nprPer10g": 2043,
-        "nprPerGram": 204
+        "nprPerTola": 2434,
+        "nprPer10g": 2087,
+        "nprPerGram": 209
       },
       "buildUp": {
         "steps": [
           {
             "key": "parity",
             "label": "International value of 1 tola",
-            "amount": 2383,
+            "amount": 2434,
             "add": null
           },
           {
             "key": "handling",
             "label": "Freight, insurance, bank commission",
-            "amount": 2407,
+            "amount": 2459,
             "add": 24
           },
           {
             "key": "duty",
             "label": "Customs duty",
-            "amount": 2722,
+            "amount": 2774,
             "add": 315
           },
           {
             "key": "vat",
             "label": "VAT @ 13%",
-            "amount": 3075,
-            "add": 354
+            "amount": 3134,
+            "add": 361
           },
           {
             "key": "margin",
             "label": "Dealer margin",
-            "amount": 3168,
-            "add": 92
+            "amount": 3228,
+            "add": 94
           }
         ],
-        "expectedRetailNprPerTola": 3168,
-        "impliedMarkupPct": 32.94,
+        "expectedRetailNprPerTola": 3228,
+        "impliedMarkupPct": 32.61,
         "calibrated": true,
         "assumptionsUnverified": [
           {
@@ -2405,18 +2405,18 @@
         ]
       },
       "indicated": {
-        "nprPerTola": 3157,
-        "nprPer10g": 2707,
-        "nprPerGram": 271,
-        "atMedianPremiumNprPerTola": 3049,
+        "nprPerTola": 3225,
+        "nprPer10g": 2765,
+        "nprPerGram": 277,
+        "atMedianPremiumNprPerTola": 3115,
         "usingPremiumPct": 32.49,
         "lastPublishedNprPerTola": 3335,
-        "repriceGapPct": -5.33,
-        "repriceGapNpr": -178
+        "repriceGapPct": -3.29,
+        "repriceGapNpr": -110
       },
       "measured": {
         "date": "2026-12-08",
-        "staleDays": 3,
+        "staleDays": 4,
         "isLive": false,
         "actualNprPerTola": 3335,
         "actualNprPer10g": 2859.5,
@@ -2429,7 +2429,7 @@
         "meanPct": 28.54,
         "medianPct": 27.94,
         "sdPct": 3.46,
-        "vsExpectedRetailPct": 5.28,
+        "vsExpectedRetailPct": 3.31,
         "regimeShift": {
           "date": "2026-06-01",
           "stepPp": 11.4,
@@ -4661,13 +4661,13 @@
     }
   },
   "ratio": {
-    "worldNow": 85.51,
+    "worldNow": 85.22,
     "nepalNow": 76.34,
     "worldMedian": 67.18,
     "nepalMedian": 63.53,
     "worldPercentile": 98.1,
     "n": 265,
-    "localSilverRichnessPct": 12.01,
+    "localSilverRichnessPct": 11.62,
     "history": [
       {
         "d": "2025-11-12",
@@ -6019,7 +6019,7 @@
       "ladderIsCalibrated": false,
       "lastPublishedNprPerTola": 254600,
       "lastPublishedDate": "2026-12-08",
-      "baselineSpotUsdOz": 3662.6
+      "baselineSpotUsdOz": 3728.68
     },
     "silver": {
       "measuredMarkupPct": 32.49,
@@ -6032,50 +6032,50 @@
       "ladderIsCalibrated": true,
       "lastPublishedNprPerTola": 3335,
       "lastPublishedDate": "2026-12-08",
-      "baselineSpotUsdOz": 42.831
+      "baselineSpotUsdOz": 43.756
     }
   },
   "parity": {
-    "nprPerTola": 203769,
-    "nprPer10g": 174702,
-    "nprPerGram": 17470,
-    "silverNprPerTola": 2383
+    "nprPerTola": 207445,
+    "nprPer10g": 177854,
+    "nprPerGram": 17785,
+    "silverNprPerTola": 2434
   },
   "buildUp": {
     "steps": [
       {
         "key": "parity",
         "label": "International value of 1 tola",
-        "amount": 203769,
+        "amount": 207445,
         "add": null
       },
       {
         "key": "handling",
         "label": "Freight, insurance, bank commission",
-        "amount": 205806,
-        "add": 2038
+        "amount": 209520,
+        "add": 2074
       },
       {
         "key": "duty",
         "label": "Customs duty",
-        "amount": 215137,
+        "amount": 218851,
         "add": 9331
       },
       {
         "key": "vat",
         "label": "VAT @ 13%",
-        "amount": 243105,
-        "add": 27968
+        "amount": 247301,
+        "add": 28451
       },
       {
         "key": "margin",
         "label": "Dealer margin",
-        "amount": 250399,
-        "add": 7293
+        "amount": 254720,
+        "add": 7419
       }
     ],
-    "expectedRetailNprPerTola": 250399,
-    "impliedMarkupPct": 22.88,
+    "expectedRetailNprPerTola": 254720,
+    "impliedMarkupPct": 22.79,
     "calibrated": false,
     "assumptionsUnverified": [
       {
@@ -6100,36 +6100,36 @@
       {
         "key": "parity",
         "label": "International value of 1 tola",
-        "amount": 2383,
+        "amount": 2434,
         "add": null
       },
       {
         "key": "handling",
         "label": "Freight, insurance, bank commission",
-        "amount": 2407,
+        "amount": 2459,
         "add": 24
       },
       {
         "key": "duty",
         "label": "Customs duty",
-        "amount": 2722,
+        "amount": 2774,
         "add": 315
       },
       {
         "key": "vat",
         "label": "VAT @ 13%",
-        "amount": 3075,
-        "add": 354
+        "amount": 3134,
+        "add": 361
       },
       {
         "key": "margin",
         "label": "Dealer margin",
-        "amount": 3168,
-        "add": 92
+        "amount": 3228,
+        "add": 94
       }
     ],
-    "expectedRetailNprPerTola": 3168,
-    "impliedMarkupPct": 32.94,
+    "expectedRetailNprPerTola": 3228,
+    "impliedMarkupPct": 32.61,
     "calibrated": true,
     "assumptionsUnverified": [
       {
@@ -6150,19 +6150,19 @@
     ]
   },
   "indicated": {
-    "nprPerTola": 246097,
-    "nprPer10g": 210992,
-    "nprPerGram": 21099,
-    "atMedianPremiumNprPerTola": 246700,
+    "nprPerTola": 250537,
+    "nprPer10g": 214798,
+    "nprPerGram": 21480,
+    "atMedianPremiumNprPerTola": 251151,
     "usingPremiumPct": 20.77,
     "lastPublishedNprPerTola": 254600,
-    "repriceGapPct": -3.34,
-    "repriceGapNpr": -8503,
-    "silverNprPerTola": 3157
+    "repriceGapPct": -1.6,
+    "repriceGapNpr": -4063,
+    "silverNprPerTola": 3225
   },
   "measured": {
     "date": "2026-12-08",
-    "staleDays": 3,
+    "staleDays": 4,
     "isLive": false,
     "actualNprPerTola": 254600,
     "actualNprPer10g": 218280,
@@ -6175,7 +6175,7 @@
     "meanPct": 21.09,
     "medianPct": 21.07,
     "sdPct": 1.65,
-    "vsExpectedRetailPct": 1.68,
+    "vsExpectedRetailPct": -0.05,
     "regimeShift": {
       "date": "2026-06-01",
       "stepPp": 9.4,
@@ -8673,7 +8673,6 @@
   "verdict": "neutral",
   "headline": "Nepali markups on 2026-12-08 — gold +20.77% (37th pctile), silver +32.49% (86th pctile). Silver is dear by local standards.",
   "flags": [
-    "reprice-pending",
     "silver-premium-high",
     "silver-reprice-pending",
     "nepal-market-closed",
