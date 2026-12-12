@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T01:55:41.745Z",
+  "generatedAt": "2026-12-12T20:14:23.976Z",
   "asOf": {
-    "record": "2026-12-12",
-    "spot": "2026-12-12T01:55:25Z",
+    "record": "2026-12-13",
+    "spot": "2026-12-12T20:13:57Z",
     "fx": "2026-12-11",
     "nepalMeasured": "2026-12-08",
-    "staleDays": 4,
+    "staleDays": 5,
     "isLive": false
   },
   "international": {
@@ -98,7 +98,7 @@
       },
       "measured": {
         "date": "2026-12-08",
-        "staleDays": 4,
+        "staleDays": 5,
         "isLive": false,
         "actualNprPerTola": 254600,
         "actualNprPer10g": 218280,
@@ -2416,7 +2416,7 @@
       },
       "measured": {
         "date": "2026-12-08",
-        "staleDays": 4,
+        "staleDays": 5,
         "isLive": false,
         "actualNprPerTola": 3335,
         "actualNprPer10g": 2859.5,
@@ -6162,7 +6162,7 @@
   },
   "measured": {
     "date": "2026-12-08",
-    "staleDays": 4,
+    "staleDays": 5,
     "isLive": false,
     "actualNprPerTola": 254600,
     "actualNprPer10g": 218280,
