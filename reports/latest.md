@@ -9,7 +9,7 @@
 | Gold | **$3,731.42 / troy oz** |
 | Silver | **$43.846 / troy oz** |
 | Gold:silver ratio | 85.1 |
-| USD/NPR (NRB selling, 2026-12-11) | 148.73 |
+| USD/NPR (NRB selling, 2026-12-12) | 148.18 |
 | INR/NPR | 1.6015 |
 
 Sources: gold-api.com (spot); Nepal Rastra Bank (official).
@@ -20,12 +20,12 @@ FENEGOSIDA last published on **2026-12-08**, 5 days ago. The indicated figure ca
 
 | | Per tola | Per 10 g |
 |---|---:|---:|
-| **Indicated now** | **NPR 2,51,346** | NPR 2,15,492 |
+| **Indicated now** | **NPR 2,50,417** | NPR 2,14,695 |
 | Last published (2026-12-08) | NPR 2,54,600 | NPR 2,18,280 |
 | World parity, same day | NPR 2,10,810 | — |
-| At the median markup instead | NPR 2,51,963 | — |
+| At the median markup instead | NPR 2,51,031 | — |
 
-**Expect the next print around -1.3%** against the last one (NPR -3,254 per tola), if the markup holds.
+**Expect the next print around -1.6%** against the last one (NPR -4,183 per tola), if the markup holds.
 
 | Markup | |
 |---|---|
@@ -39,13 +39,13 @@ FENEGOSIDA last published on **2026-12-08**, 5 days ago. The indicated figure ca
 
 | Step | Adds | Running total / tola |
 |---|---:|---:|
-| International value of 1 tola | — | NPR 2,08,115 |
-| Freight, insurance, bank commission | NPR 2,081 | NPR 2,10,196 |
-| Customs duty | NPR 9,331 | NPR 2,19,527 |
-| VAT @ 13% | NPR 28,539 | NPR 2,48,066 |
-| Dealer margin | NPR 7,442 | NPR 2,55,508 |
+| International value of 1 tola | — | NPR 2,07,346 |
+| Freight, insurance, bank commission | NPR 2,073 | NPR 2,09,419 |
+| Customs duty | NPR 9,331 | NPR 2,18,750 |
+| VAT @ 13% | NPR 28,438 | NPR 2,47,188 |
+| Dealer margin | NPR 7,416 | NPR 2,54,603 |
 
-Ladder total +22.77% against a markup measured at +20.77%.
+Ladder total +22.79% against a markup measured at +20.77%.
 </details>
 
 | Window | World price | USD/NPR | Nepali rate | Markup |
@@ -64,12 +64,12 @@ FENEGOSIDA last published on **2026-12-08**, 5 days ago. The indicated figure ca
 
 | | Per tola | Per 10 g |
 |---|---:|---:|
-| **Indicated now** | **NPR 3,240** | NPR 2,778 |
+| **Indicated now** | **NPR 3,228** | NPR 2,768 |
 | Last published (2026-12-08) | NPR 3,335 | NPR 2,859.5 |
 | World parity, same day | NPR 2,517 | — |
-| At the median markup instead | NPR 3,129 | — |
+| At the median markup instead | NPR 3,117 | — |
 
-**Expect the next print around -2.9%** against the last one (NPR -95 per tola), if the markup holds.
+**Expect the next print around -3.2%** against the last one (NPR -107 per tola), if the markup holds.
 
 | Markup | |
 |---|---|
@@ -83,13 +83,13 @@ FENEGOSIDA last published on **2026-12-08**, 5 days ago. The indicated figure ca
 
 | Step | Adds | Running total / tola |
 |---|---:|---:|
-| International value of 1 tola | — | NPR 2,445 |
-| Freight, insurance, bank commission | NPR 24 | NPR 2,470 |
-| Customs duty | NPR 315 | NPR 2,785 |
-| VAT @ 13% | NPR 362 | NPR 3,147 |
-| Dealer margin | NPR 94 | NPR 3,241 |
+| International value of 1 tola | — | NPR 2,436 |
+| Freight, insurance, bank commission | NPR 24 | NPR 2,461 |
+| Customs duty | NPR 315 | NPR 2,776 |
+| VAT @ 13% | NPR 361 | NPR 3,137 |
+| Dealer margin | NPR 94 | NPR 3,231 |
 
-Ladder total +32.54% against a markup measured at +32.49%.
+Ladder total +32.60% against a markup measured at +32.49%.
 
 **This ladder is calibrated, not independent.** Silver's duty was back-solved from observed prices rather than read from the Finance Act, so it describes the markup instead of confirming it.
 </details>
@@ -117,6 +117,6 @@ The ratio is the standard bullion yardstick, and locally it carries extra inform
 
 ---
 
-Generated 2026-12-12T22:45:11.911Z · flags: silver-premium-high, silver-reprice-pending, nepal-market-closed, nepal-data-stale
+Generated 2026-12-13T00:34:33.555Z · flags: silver-premium-high, silver-reprice-pending, nepal-market-closed, nepal-data-stale
 
 Information only, not investment advice. Dealer buy/sell spreads are not reflected in any figure here.
