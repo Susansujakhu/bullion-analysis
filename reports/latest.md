@@ -1,4 +1,4 @@
-# Bullion read - 2026-12-13
+# Bullion read - 2026-12-14
 
 **Nepali markups on 2026-12-08 — gold +20.77% (37th pctile), silver +32.49% (86th pctile). Silver is dear by local standards.**
 
@@ -16,7 +16,7 @@ Sources: gold-api.com (spot); Nepal Rastra Bank (official).
 
 ## Gold
 
-FENEGOSIDA last published on **2026-12-08**, 5 days ago. The indicated figure carries today's world price and rupee through the measured markup of +20.77%.
+FENEGOSIDA last published on **2026-12-08**, 6 days ago. The indicated figure carries today's world price and rupee through the measured markup of +20.77%.
 
 | | Per tola | Per 10 g |
 |---|---:|---:|
@@ -60,7 +60,7 @@ Over 1 month the Nepali gold rate moved -10.4%: -8.3% from the world price, -1.0
 
 ## Silver
 
-FENEGOSIDA last published on **2026-12-08**, 5 days ago. The indicated figure carries today's world price and rupee through the measured markup of +32.49%.
+FENEGOSIDA last published on **2026-12-08**, 6 days ago. The indicated figure carries today's world price and rupee through the measured markup of +32.49%.
 
 | | Per tola | Per 10 g |
 |---|---:|---:|
@@ -117,6 +117,6 @@ The ratio is the standard bullion yardstick, and locally it carries extra inform
 
 ---
 
-Generated 2026-12-13T00:34:33.555Z · flags: silver-premium-high, silver-reprice-pending, nepal-market-closed, nepal-data-stale
+Generated 2026-12-13T19:35:10.458Z · flags: silver-premium-high, silver-reprice-pending, nepal-market-closed, nepal-data-stale
 
 Information only, not investment advice. Dealer buy/sell spreads are not reflected in any figure here.
