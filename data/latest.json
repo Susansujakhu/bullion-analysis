@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-14T23:18:24.588Z",
+  "generatedAt": "2026-12-15T02:47:11.804Z",
   "record": {
     "d": "2026-12-15",
-    "fetchedAt": "2026-12-14T23:18:24.580Z",
+    "fetchedAt": "2026-12-15T02:47:11.797Z",
     "spot": {
-      "xauUsdOz": 3663.1,
-      "xagUsdOz": 41.873,
-      "asOf": "2026-12-14T23:18:01Z",
+      "xauUsdOz": 3689.53,
+      "xagUsdOz": 42.339,
+      "asOf": "2026-12-15T02:47:01Z",
       "src": "gold-api.com (spot)"
     },
     "fx": {
       "usdNpr": 148.18,
       "usdNprBuy": 147.58,
       "inrNpr": 1.6015,
-      "asOf": "2026-12-13",
+      "asOf": "2026-12-14",
       "src": "Nepal Rastra Bank (official)"
     },
     "nepal": {
