@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T02:47:11.804Z",
+  "generatedAt": "2026-12-15T05:41:28.068Z",
   "record": {
     "d": "2026-12-15",
-    "fetchedAt": "2026-12-15T02:47:11.797Z",
+    "fetchedAt": "2026-12-15T05:41:28.058Z",
     "spot": {
-      "xauUsdOz": 3689.53,
-      "xagUsdOz": 42.339,
-      "asOf": "2026-12-15T02:47:01Z",
+      "xauUsdOz": 3696.2,
+      "xagUsdOz": 42.492,
+      "asOf": "2026-12-15T05:41:02Z",
       "src": "gold-api.com (spot)"
     },
     "fx": {
@@ -18,15 +18,15 @@
     },
     "nepal": {
       "rates": {
-        "gold_chhapawal_10g": 215105,
-        "gold_chhapawal_tola": 250900,
-        "silver_10g": 2718,
-        "silver_tola": 3170,
+        "gold_chhapawal_10g": 213735,
+        "gold_chhapawal_tola": 249300,
+        "silver_10g": 2658,
+        "silver_tola": 3100,
         "त_ज_ब_स_न_१०_ग_र_म": 1,
         "त_ज_ब_स_न_१_त_ल": 1
       },
-      "asOf": "2026-12-14",
-      "staleDays": 1,
+      "asOf": "2026-12-15",
+      "staleDays": 0,
       "src": "FENEGOSIDA (fenegosida.org)",
       "unmappedLabels": [
         "तेजाबी सुन( १० ग्राम )",
