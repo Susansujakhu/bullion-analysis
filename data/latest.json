@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-15T05:41:28.068Z",
+  "generatedAt": "2026-12-16T00:48:26.816Z",
   "record": {
-    "d": "2026-12-15",
-    "fetchedAt": "2026-12-15T05:41:28.058Z",
+    "d": "2026-12-16",
+    "fetchedAt": "2026-12-16T00:48:26.807Z",
     "spot": {
-      "xauUsdOz": 3696.2,
-      "xagUsdOz": 42.492,
-      "asOf": "2026-12-15T05:41:02Z",
+      "xauUsdOz": 3700.55,
+      "xagUsdOz": 42.686,
+      "asOf": "2026-12-16T00:48:04Z",
       "src": "gold-api.com (spot)"
     },
     "fx": {
-      "usdNpr": 148.18,
-      "usdNprBuy": 147.58,
+      "usdNpr": 147.8,
+      "usdNprBuy": 147.2,
       "inrNpr": 1.6015,
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "src": "Nepal Rastra Bank (official)"
     },
     "nepal": {
@@ -26,7 +26,7 @@
         "त_ज_ब_स_न_१_त_ल": 1
       },
       "asOf": "2026-12-15",
-      "staleDays": 0,
+      "staleDays": 1,
       "src": "FENEGOSIDA (fenegosida.org)",
       "unmappedLabels": [
         "तेजाबी सुन( १० ग्राम )",
