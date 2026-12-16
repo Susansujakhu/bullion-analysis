@@ -6,9 +6,9 @@
 
 | | |
 |---|---|
-| Gold | **$3,687.18 / troy oz** |
-| Silver | **$42.339 / troy oz** |
-| Gold:silver ratio | 87.09 |
+| Gold | **$3,683.6 / troy oz** |
+| Silver | **$42.348 / troy oz** |
+| Gold:silver ratio | 86.98 |
 | USD/NPR (NRB selling, 2026-12-15) | 147.8 |
 | INR/NPR | 1.6015 |
 
@@ -20,12 +20,12 @@ FENEGOSIDA last published on **2026-12-15**, 1 day ago. The indicated figure car
 
 | | Per tola | Per 10 g |
 |---|---:|---:|
-| **Indicated now** | **NPR 2,48,054** | NPR 2,12,670 |
+| **Indicated now** | **NPR 2,47,813** | NPR 2,12,463 |
 | Last published (2026-12-15) | NPR 2,49,300 | NPR 2,13,735 |
 | World parity, same day | NPR 2,05,389 | — |
-| At the median markup instead | NPR 2,47,423 | — |
+| At the median markup instead | NPR 2,47,183 | — |
 
-**Expect the next print around -0.5%** against the last one (NPR -1,246 per tola), if the markup holds.
+**Expect the next print around -0.6%** against the last one (NPR -1,487 per tola), if the markup holds.
 
 | Markup | |
 |---|---|
@@ -39,11 +39,11 @@ FENEGOSIDA last published on **2026-12-15**, 1 day ago. The indicated figure car
 
 | Step | Adds | Running total / tola |
 |---|---:|---:|
-| International value of 1 tola | — | NPR 2,04,362 |
-| Freight, insurance, bank commission | NPR 2,044 | NPR 2,06,406 |
-| Customs duty | NPR 9,331 | NPR 2,15,737 |
-| VAT @ 13% | NPR 28,046 | NPR 2,43,782 |
-| Dealer margin | NPR 7,313 | NPR 2,51,096 |
+| International value of 1 tola | — | NPR 2,04,164 |
+| Freight, insurance, bank commission | NPR 2,042 | NPR 2,06,205 |
+| Customs duty | NPR 9,331 | NPR 2,15,536 |
+| VAT @ 13% | NPR 28,020 | NPR 2,43,556 |
+| Dealer margin | NPR 7,307 | NPR 2,50,863 |
 
 Ladder total +22.87% against a markup measured at +21.38%.
 </details>
@@ -63,12 +63,12 @@ FENEGOSIDA last published on **2026-12-15**, 1 day ago. The indicated figure car
 
 | | Per tola | Per 10 g |
 |---|---:|---:|
-| **Indicated now** | **NPR 3,081** | NPR 2,641 |
+| **Indicated now** | **NPR 3,082** | NPR 2,642 |
 | Last published (2026-12-15) | NPR 3,100 | NPR 2,658 |
 | World parity, same day | NPR 2,361 | — |
 | At the median markup instead | NPR 3,004 | — |
 
-**Expect the next print around -0.6%** against the last one (NPR -19 per tola), if the markup holds.
+**Expect the next print around -0.6%** against the last one (NPR -18 per tola), if the markup holds.
 
 | Markup | |
 |---|---|
@@ -83,10 +83,10 @@ FENEGOSIDA last published on **2026-12-15**, 1 day ago. The indicated figure car
 | Step | Adds | Running total / tola |
 |---|---:|---:|
 | International value of 1 tola | — | NPR 2,347 |
-| Freight, insurance, bank commission | NPR 23 | NPR 2,370 |
-| Customs duty | NPR 315 | NPR 2,685 |
-| VAT @ 13% | NPR 349 | NPR 3,034 |
-| Dealer margin | NPR 91 | NPR 3,125 |
+| Freight, insurance, bank commission | NPR 23 | NPR 2,371 |
+| Customs duty | NPR 315 | NPR 2,686 |
+| VAT @ 13% | NPR 349 | NPR 3,035 |
+| Dealer margin | NPR 91 | NPR 3,126 |
 
 Ladder total +33.17% against a markup measured at +31.29%.
 
@@ -106,15 +106,15 @@ Over 1 month the Nepali silver rate moved -13.9%: -12.7% from the world price, -
 
 | | Now | Median | |
 |---|---:|---:|---|
-| World ratio | **87.09** | 67.19 | 99.2th percentile of 266 days |
+| World ratio | **86.98** | 67.19 | 98.9th percentile of 266 days |
 | Nepal ratio | **80.42** | 63.6 | published rates |
 
-Nepal's ratio sits **8.3% below** the world ratio, which means silver carries the heavier local markup of the two — it is relatively dearer here than gold is. One tola of gold buys 80.42 tola of silver in Kathmandu against 87.09 internationally.
+Nepal's ratio sits **8.2% below** the world ratio, which means silver carries the heavier local markup of the two — it is relatively dearer here than gold is. One tola of gold buys 80.42 tola of silver in Kathmandu against 86.98 internationally.
 
 The ratio is the standard bullion yardstick, and locally it carries extra information: the two metals do not attract the same markup, so the Nepali ratio drifts from the world one whenever one metal becomes relatively costlier to import than the other.
 
 ---
 
-Generated 2026-12-16T01:29:48.330Z · flags: nepal-market-closed
+Generated 2026-12-16T02:40:09.558Z · flags: nepal-market-closed
 
 Information only, not investment advice. Dealer buy/sell spreads are not reflected in any figure here.
