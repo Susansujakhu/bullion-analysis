@@ -7,14 +7,14 @@
 | | Gold | Silver |
 |---|---:|---:|
 | Now | NPR 2,49,900 | NPR 3,125 |
-| **Central, 5 sessions** | **NPR 2,46,715** | **NPR 3,004** |
-| Change | -1.27% | -3.86% |
-| 68% band | NPR 2,39,303 – NPR 2,58,034 | NPR 2,767 – NPR 3,246 |
-| Markup now | +24.4% | +35.4% |
+| **Central, 5 sessions** | **NPR 2,46,648** | **NPR 3,006** |
+| Change | -1.30% | -3.80% |
+| 68% band | NPR 2,39,243 – NPR 2,57,958 | NPR 2,770 – NPR 3,248 |
+| Markup now | +24.4% | +35.3% |
 | Reversion half-life | 4.4 sessions | 1.9 sessions |
-| Stickiness (corr) | -0.516 | -0.651 |
-| World daily vol | 1.973% | 3.463% |
-| Combined 5-session sd | ±3.81% | ±5.97% |
+| Stickiness (corr) | -0.517 | -0.651 |
+| World daily vol | 1.972% | 3.46% |
+| Combined 5-session sd | ±3.81% | ±5.96% |
 
 Silver's markup reverts roughly 2.3× faster than gold's, and silver is the more volatile metal by a wide margin. The two are not one asset with different price tags.
 
@@ -23,17 +23,17 @@ Silver's markup reverts roughly 2.3× faster than gold's, and silver is the more
 | | NPR / tola | vs now |
 |---|---:|---:|
 | Now (2026-12-16) | NPR 2,49,900 | — |
-| **Central, 5 sessions out** | **NPR 2,46,715** | -1.27% |
-| 68% band | NPR 2,39,303 — NPR 2,58,034 | |
-| 95% band | NPR 2,27,022 — NPR 2,72,342 | |
+| **Central, 5 sessions out** | **NPR 2,46,648** | -1.30% |
+| 68% band | NPR 2,39,243 — NPR 2,57,958 | |
+| 95% band | NPR 2,26,972 — NPR 2,72,253 | |
 
-The markup is +24.35% against a trailing median of +21.40%; history says about 54% of that gap decays within 5 sessions (AR(1) φ=0.8555, half-life 4.4 sessions, R²=0.659). That decay is why the central case is not simply today's price.
+The markup is +24.41% against a trailing median of +21.40%; history says about 54% of that gap decays within 5 sessions (AR(1) φ=0.8555, half-life 4.4 sessions, R²=0.659). That decay is why the central case is not simply today's price.
 
 | Band composition | |
 |---|---|
 | World price, 5-session sd | ±4.41% |
-| Markup reversion | -1.6pp |
-| Spot/markup correlation | -0.516 |
+| Markup reversion | -1.63pp |
+| Spot/markup correlation | -0.517 |
 | **Combined sd** | **±3.81%** |
 | Same, legs assumed independent | ±5.2% |
 
@@ -47,21 +47,21 @@ The band uses empirical quantiles of this model's own past errors rather than a 
 
 | If world gold does | Spot | Markup then | Nepali rate | vs now |
 |---|---:|---:|---:|---:|
-| -5% | $3444.6 | +25.8% | **NPR 2,40,256** | -3.9% |
-| -2% | $3553.4 | +24.0% | **NPR 2,44,194** | -2.3% |
-| 0% | $3625.9 | +22.8% | **NPR 2,46,694** | -1.3% |
-| +2% | $3698.4 | +21.5% | **NPR 2,49,096** | -0.3% |
-| +5% | $3807.2 | +19.7% | **NPR 2,52,511** | +1.0% |
+| -5% | $3442.9 | +25.9% | **NPR 2,40,191** | -3.9% |
+| -2% | $3551.6 | +24.0% | **NPR 2,44,127** | -2.3% |
+| 0% | $3624.1 | +22.8% | **NPR 2,46,627** | -1.3% |
+| +2% | $3696.6 | +21.6% | **NPR 2,49,028** | -0.3% |
+| +5% | $3805.3 | +19.7% | **NPR 2,52,442** | +1.0% |
 
 <details><summary>Technical state</summary>
 
 | | |
 |---|---|
-| Last (2026-12-16) | $3,643 |
+| Last (2026-12-16) | $3,644 |
 | Trend | downtrend |
 | 20 / 50 / 200-day average | $3,690 / $3,911 / $4,326 |
-| Distance from 50 / 200-day | -6.9% / -15.8% |
-| RSI(14) | 39 (neutral) |
+| Distance from 50 / 200-day | -6.8% / -15.8% |
+| RSI(14) | 40 (neutral) |
 | Realised vol, 30d / 90d | 1.97% / 1.53% |
 | Resistance above | $3,802, $4,115, $4,152 |
 | Support below | $3,515 |
@@ -93,18 +93,18 @@ Deviation from each observation's own trailing median, in percentage points.
 | | NPR / tola | vs now |
 |---|---:|---:|
 | Now (2026-12-16) | NPR 3,125 | — |
-| **Central, 5 sessions out** | **NPR 3,004** | -3.86% |
-| 68% band | NPR 2,767 — NPR 3,246 | |
-| 95% band | NPR 2,595 — NPR 3,432 | |
+| **Central, 5 sessions out** | **NPR 3,006** | -3.80% |
+| 68% band | NPR 2,770 — NPR 3,248 | |
+| 95% band | NPR 2,598 — NPR 3,434 | |
 
-The markup is +35.42% against a trailing median of +29.01%; history says about 83% of that gap decays within 5 sessions (AR(1) φ=0.6993, half-life 1.9 sessions, R²=0.363). That decay is why the central case is not simply today's price.
+The markup is +35.30% against a trailing median of +29.01%; history says about 83% of that gap decays within 5 sessions (AR(1) φ=0.6993, half-life 1.9 sessions, R²=0.363). That decay is why the central case is not simply today's price.
 
 | Band composition | |
 |---|---|
 | World price, 5-session sd | ±7.74% |
-| Markup reversion | -5.34pp |
+| Markup reversion | -5.24pp |
 | Spot/markup correlation | -0.651 |
-| **Combined sd** | **±5.97%** |
+| **Combined sd** | **±5.96%** |
 | Same, legs assumed independent | ±8.73% |
 
 Local prices are sticky: the markup absorbs about 0.88pp of every 1% world move in the opposite direction, narrowing the band by 31.7% and leaving the Nepali rate 23% less volatile than the world price itself.
@@ -117,20 +117,20 @@ The band uses empirical quantiles of this model's own past errors rather than a 
 
 | If world silver does | Spot | Markup then | Nepali rate | vs now |
 |---|---:|---:|---:|---:|
-| -5% | $39.55 | +34.5% | **NPR 2,949** | -5.6% |
-| -2% | $40.8 | +31.9% | **NPR 2,982** | -4.6% |
-| 0% | $41.64 | +30.1% | **NPR 3,002** | -3.9% |
-| +2% | $42.47 | +28.3% | **NPR 3,020** | -3.4% |
-| +5% | $43.72 | +25.7% | **NPR 3,045** | -2.6% |
+| -5% | $39.59 | +34.5% | **NPR 2,951** | -5.6% |
+| -2% | $40.84 | +31.8% | **NPR 2,984** | -4.5% |
+| 0% | $41.67 | +30.1% | **NPR 3,004** | -3.9% |
+| +2% | $42.5 | +28.3% | **NPR 3,022** | -3.3% |
+| +5% | $43.75 | +25.6% | **NPR 3,047** | -2.5% |
 
 <details><summary>Technical state</summary>
 
 | | |
 |---|---|
-| Last (2026-12-16) | $41.83 |
+| Last (2026-12-16) | $41.89 |
 | Trend | downtrend |
 | 20 / 50 / 200-day average | $43.39 / $49.7 / $64.18 |
-| Distance from 50 / 200-day | -15.8% / -34.8% |
+| Distance from 50 / 200-day | -15.7% / -34.7% |
 | RSI(14) | 38 (neutral) |
 | Realised vol, 30d / 90d | 3.46% / 2.72% |
 | Resistance above | $45.93, $52.56, $60.02 |
@@ -167,6 +167,6 @@ Deviation from each observation's own trailing median, in percentage points.
 
 ---
 
-Generated 2026-12-16T16:17:43.979Z · horizon 5 sessions
+Generated 2026-12-16T17:37:11.334Z · horizon 5 sessions
 
 **Information only. Not investment advice.** This is a statistical description of published prices, not a recommendation to buy or sell anything. Dealer buy/sell spreads alone exceed most of the moves projected here, and bullion in Nepal is a hold-for-years asset rather than a weekly trade.
