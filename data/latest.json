@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T17:37:10.590Z",
+  "generatedAt": "2026-12-16T19:08:43.496Z",
   "record": {
-    "d": "2026-12-16",
-    "fetchedAt": "2026-12-16T17:37:10.577Z",
+    "d": "2026-12-17",
+    "fetchedAt": "2026-12-16T19:08:43.485Z",
     "spot": {
-      "xauUsdOz": 3624.08,
-      "xagUsdOz": 41.671,
-      "asOf": "2026-12-16T17:37:05Z",
+      "xauUsdOz": 3638.64,
+      "xagUsdOz": 42.181,
+      "asOf": "2026-12-16T19:08:35Z",
       "src": "gold-api.com (spot)"
     },
     "fx": {
@@ -26,7 +26,7 @@
         "त_ज_ब_स_न_१_त_ल": 1
       },
       "asOf": "2026-12-16",
-      "staleDays": 0,
+      "staleDays": 1,
       "src": "FENEGOSIDA (fenegosida.org)",
       "unmappedLabels": [
         "तेजाबी सुन( १० ग्राम )",
