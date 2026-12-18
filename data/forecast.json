@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:24:31.370Z",
+  "generatedAt": "2026-12-18T15:20:33.348Z",
   "horizonSessions": 5,
   "metals": {
     "gold": {
@@ -7,94 +7,94 @@
       "label": "Gold",
       "basis": {
         "date": "2026-12-18",
-        "spotUsdOz": 3657.91,
+        "spotUsdOz": 3636.28,
         "usdNpr": 147.65,
         "nprPerTola": 249200,
-        "markupPct": 23.04,
+        "markupPct": 23.77,
         "markupTrailingMedianPct": 21.55,
         "observations": 269
       },
       "projection": {
-        "centralNprPerTola": 247559,
-        "centralChangePct": -0.66,
+        "centralNprPerTola": 246778,
+        "centralChangePct": -0.97,
         "band68": {
-          "lo": 240336,
-          "hi": 258518
+          "lo": 239533,
+          "hi": 257772
         },
         "band95": {
-          "lo": 228225,
-          "hi": 272691
+          "lo": 227390,
+          "hi": 271994
         }
       },
       "drivers": {
-        "markupNowPct": 23.04,
-        "markupExpectedPct": 22.23,
-        "markupMovePp": -0.81,
-        "decayFactor": 0.456,
-        "ar1Phi": 0.8546,
+        "markupNowPct": 23.77,
+        "markupExpectedPct": 22.56,
+        "markupMovePp": -1.21,
+        "decayFactor": 0.457,
+        "ar1Phi": 0.855,
         "ar1HalfLifeSessions": 4.4,
         "ar1R2": 0.658,
-        "spotDailyVolPct": 1.936,
-        "spot5SessionSdPct": 4.33,
-        "combinedSdPct": 3.74,
-        "combinedSdIgnoringStickinessPct": 5.14,
-        "stickinessDampeningPct": 27.2,
-        "vsSpotAloneDampeningPct": 13.6,
-        "spotMarkupCorr": -0.517,
+        "spotDailyVolPct": 1.951,
+        "spot5SessionSdPct": 4.36,
+        "combinedSdPct": 3.77,
+        "combinedSdIgnoringStickinessPct": 5.16,
+        "stickinessDampeningPct": 27,
+        "vsSpotAloneDampeningPct": 13.7,
+        "spotMarkupCorr": -0.518,
         "stickinessPpPerPctSpot": -0.619
       },
       "scenarios": [
         {
           "spotPct": -5,
-          "spotUsdOz": 3475,
-          "markupPct": 25.32,
-          "nprPerTola": 241129,
-          "changePct": -3.24
+          "spotUsdOz": 3454.5,
+          "markupPct": 25.66,
+          "nprPerTola": 240347,
+          "changePct": -3.55
         },
         {
           "spotPct": -2,
-          "spotUsdOz": 3584.8,
-          "markupPct": 23.47,
-          "nprPerTola": 245059,
-          "changePct": -1.66
+          "spotUsdOz": 3563.6,
+          "markupPct": 23.8,
+          "nprPerTola": 244273,
+          "changePct": -1.98
         },
         {
           "spotPct": 0,
-          "spotUsdOz": 3657.9,
-          "markupPct": 22.23,
-          "nprPerTola": 247554,
-          "changePct": -0.66
+          "spotUsdOz": 3636.3,
+          "markupPct": 22.56,
+          "nprPerTola": 246766,
+          "changePct": -0.98
         },
         {
           "spotPct": 2,
-          "spotUsdOz": 3731.1,
-          "markupPct": 20.99,
-          "nprPerTola": 249948,
-          "changePct": 0.3
+          "spotUsdOz": 3709,
+          "markupPct": 21.33,
+          "nprPerTola": 249159,
+          "changePct": -0.02
         },
         {
           "spotPct": 5,
-          "spotUsdOz": 3840.8,
-          "markupPct": 19.13,
-          "nprPerTola": 253352,
-          "changePct": 1.67
+          "spotUsdOz": 3818.1,
+          "markupPct": 19.47,
+          "nprPerTola": 252561,
+          "changePct": 1.35
         }
       ],
       "technicals": {
         "label": "Gold (COMEX GC=F)",
         "asOf": "2026-12-18",
-        "last": 3674.89990234375,
+        "last": 3654.300048828125,
         "trend": "downtrend",
-        "sma20": 3689.025012207031,
-        "sma50": 3893.4499951171874,
-        "sma200": 4311.52599609375,
-        "pctFromSma50": -5.613275964697717,
-        "pctFromSma200": -14.765679119800845,
+        "sma20": 3687.99501953125,
+        "sma50": 3893.037998046875,
+        "sma200": 4311.422996826172,
+        "pctFromSma50": -6.132433059695908,
+        "pctFromSma200": -15.241439971948555,
         "recentCross": null,
-        "rsi14": 43.247081206633325,
-        "dailyVol30": 0.019363557843828857,
-        "dailyVol90": 0.0156824529106001,
-        "slope20PctPerDay": 0.22501163817379347,
+        "rsi14": 42.10866075936281,
+        "dailyVol30": 0.019513868089040754,
+        "dailyVol90": 0.01574966565573657,
+        "slope20PctPerDay": 0.21822698583320682,
         "support": [
           3515.39990234375
         ],
@@ -361,38 +361,38 @@
       "label": "Silver",
       "basis": {
         "date": "2026-12-18",
-        "spotUsdOz": 42.569,
+        "spotUsdOz": 42.341,
         "usdNpr": 147.65,
         "nprPerTola": 3130,
-        "markupPct": 32.8,
+        "markupPct": 33.51,
         "markupTrailingMedianPct": 29.68,
         "observations": 269
       },
       "projection": {
-        "centralNprPerTola": 3069,
-        "centralChangePct": -1.94,
+        "centralNprPerTola": 3056,
+        "centralChangePct": -2.37,
         "band68": {
-          "lo": 2829,
-          "hi": 3315
+          "lo": 2817,
+          "hi": 3301
         },
         "band95": {
-          "lo": 2652,
-          "hi": 3505
+          "lo": 2640,
+          "hi": 3490
         }
       },
       "drivers": {
-        "markupNowPct": 32.8,
-        "markupExpectedPct": 30.19,
-        "markupMovePp": -2.6,
-        "decayFactor": 0.165,
-        "ar1Phi": 0.6977,
+        "markupNowPct": 33.51,
+        "markupExpectedPct": 30.31,
+        "markupMovePp": -3.2,
+        "decayFactor": 0.166,
+        "ar1Phi": 0.698,
         "ar1HalfLifeSessions": 1.9,
-        "ar1R2": 0.362,
-        "spotDailyVolPct": 3.468,
-        "spot5SessionSdPct": 7.75,
-        "combinedSdPct": 5.96,
-        "combinedSdIgnoringStickinessPct": 8.77,
-        "stickinessDampeningPct": 32,
+        "ar1R2": 0.361,
+        "spotDailyVolPct": 3.47,
+        "spot5SessionSdPct": 7.76,
+        "combinedSdPct": 5.97,
+        "combinedSdIgnoringStickinessPct": 8.76,
+        "stickinessDampeningPct": 31.9,
         "vsSpotAloneDampeningPct": 23.1,
         "spotMarkupCorr": -0.651,
         "stickinessPpPerPctSpot": -0.885
@@ -400,55 +400,55 @@
       "scenarios": [
         {
           "spotPct": -5,
-          "spotUsdOz": 40.44,
-          "markupPct": 34.61,
-          "nprPerTola": 3014,
-          "changePct": -3.7
+          "spotUsdOz": 40.22,
+          "markupPct": 34.73,
+          "nprPerTola": 3001,
+          "changePct": -4.13
         },
         {
           "spotPct": -2,
-          "spotUsdOz": 41.72,
-          "markupPct": 31.96,
-          "nprPerTola": 3048,
-          "changePct": -2.62
+          "spotUsdOz": 41.49,
+          "markupPct": 32.08,
+          "nprPerTola": 3035,
+          "changePct": -3.05
         },
         {
           "spotPct": 0,
-          "spotUsdOz": 42.57,
-          "markupPct": 30.19,
-          "nprPerTola": 3069,
-          "changePct": -1.96
+          "spotUsdOz": 42.34,
+          "markupPct": 30.31,
+          "nprPerTola": 3055,
+          "changePct": -2.4
         },
         {
           "spotPct": 2,
-          "spotUsdOz": 43.42,
-          "markupPct": 28.42,
-          "nprPerTola": 3087,
-          "changePct": -1.36
+          "spotUsdOz": 43.19,
+          "markupPct": 28.54,
+          "nprPerTola": 3074,
+          "changePct": -1.8
         },
         {
           "spotPct": 5,
-          "spotUsdOz": 44.7,
-          "markupPct": 25.77,
-          "nprPerTola": 3113,
-          "changePct": -0.56
+          "spotUsdOz": 44.46,
+          "markupPct": 25.89,
+          "nprPerTola": 3099,
+          "changePct": -1
         }
       ],
       "technicals": {
         "label": "Silver (COMEX SI=F)",
         "asOf": "2026-12-18",
-        "last": 42.724998474121094,
+        "last": 42.60499954223633,
         "trend": "downtrend",
-        "sma20": 43.20194931030274,
-        "sma50": 49.030359802246096,
-        "sma200": 63.78936477661133,
-        "pctFromSma50": -12.860116371889552,
-        "pctFromSma200": -33.02175272673915,
+        "sma20": 43.19594936370849,
+        "sma50": 49.0279598236084,
+        "sma200": 63.788764781951905,
+        "pctFromSma50": -13.100606887336209,
+        "pctFromSma200": -33.20924195997163,
         "recentCross": null,
-        "rsi14": 42.107021311734314,
-        "dailyVol30": 0.03467648053537988,
-        "dailyVol90": 0.027796745953722644,
-        "slope20PctPerDay": 0.13956544485444086,
+        "rsi14": 41.812600897629686,
+        "dailyVol30": 0.03470035231784178,
+        "dailyVol90": 0.02780869254479845,
+        "slope20PctPerDay": 0.13593490048403734,
         "support": [
           40.051998138427734
         ],
@@ -521,7 +521,7 @@
         {
           "month": 12,
           "name": "Dec",
-          "medianDevPp": 3.01,
+          "medianDevPp": 3.37,
           "n": 10
         }
       ],
@@ -713,95 +713,95 @@
   },
   "basis": {
     "date": "2026-12-18",
-    "spotUsdOz": 3657.91,
+    "spotUsdOz": 3636.28,
     "usdNpr": 147.65,
     "nprPerTola": 249200,
-    "markupPct": 23.04,
+    "markupPct": 23.77,
     "markupTrailingMedianPct": 21.55,
     "observations": 269
   },
   "projection": {
-    "centralNprPerTola": 247559,
-    "centralChangePct": -0.66,
+    "centralNprPerTola": 246778,
+    "centralChangePct": -0.97,
     "band68": {
-      "lo": 240336,
-      "hi": 258518
+      "lo": 239533,
+      "hi": 257772
     },
     "band95": {
-      "lo": 228225,
-      "hi": 272691
+      "lo": 227390,
+      "hi": 271994
     }
   },
   "drivers": {
-    "markupNowPct": 23.04,
-    "markupExpectedPct": 22.23,
-    "markupMovePp": -0.81,
-    "decayFactor": 0.456,
-    "ar1Phi": 0.8546,
+    "markupNowPct": 23.77,
+    "markupExpectedPct": 22.56,
+    "markupMovePp": -1.21,
+    "decayFactor": 0.457,
+    "ar1Phi": 0.855,
     "ar1HalfLifeSessions": 4.4,
     "ar1R2": 0.658,
-    "spotDailyVolPct": 1.936,
-    "spot5SessionSdPct": 4.33,
-    "combinedSdPct": 3.74,
-    "combinedSdIgnoringStickinessPct": 5.14,
-    "stickinessDampeningPct": 27.2,
-    "vsSpotAloneDampeningPct": 13.6,
-    "spotMarkupCorr": -0.517,
+    "spotDailyVolPct": 1.951,
+    "spot5SessionSdPct": 4.36,
+    "combinedSdPct": 3.77,
+    "combinedSdIgnoringStickinessPct": 5.16,
+    "stickinessDampeningPct": 27,
+    "vsSpotAloneDampeningPct": 13.7,
+    "spotMarkupCorr": -0.518,
     "stickinessPpPerPctSpot": -0.619
   },
   "scenarios": [
     {
       "spotPct": -5,
-      "spotUsdOz": 3475,
-      "markupPct": 25.32,
-      "nprPerTola": 241129,
-      "changePct": -3.24
+      "spotUsdOz": 3454.5,
+      "markupPct": 25.66,
+      "nprPerTola": 240347,
+      "changePct": -3.55
     },
     {
       "spotPct": -2,
-      "spotUsdOz": 3584.8,
-      "markupPct": 23.47,
-      "nprPerTola": 245059,
-      "changePct": -1.66
+      "spotUsdOz": 3563.6,
+      "markupPct": 23.8,
+      "nprPerTola": 244273,
+      "changePct": -1.98
     },
     {
       "spotPct": 0,
-      "spotUsdOz": 3657.9,
-      "markupPct": 22.23,
-      "nprPerTola": 247554,
-      "changePct": -0.66
+      "spotUsdOz": 3636.3,
+      "markupPct": 22.56,
+      "nprPerTola": 246766,
+      "changePct": -0.98
     },
     {
       "spotPct": 2,
-      "spotUsdOz": 3731.1,
-      "markupPct": 20.99,
-      "nprPerTola": 249948,
-      "changePct": 0.3
+      "spotUsdOz": 3709,
+      "markupPct": 21.33,
+      "nprPerTola": 249159,
+      "changePct": -0.02
     },
     {
       "spotPct": 5,
-      "spotUsdOz": 3840.8,
-      "markupPct": 19.13,
-      "nprPerTola": 253352,
-      "changePct": 1.67
+      "spotUsdOz": 3818.1,
+      "markupPct": 19.47,
+      "nprPerTola": 252561,
+      "changePct": 1.35
     }
   ],
   "technicals": {
     "gold": {
       "label": "Gold (COMEX GC=F)",
       "asOf": "2026-12-18",
-      "last": 3674.89990234375,
+      "last": 3654.300048828125,
       "trend": "downtrend",
-      "sma20": 3689.025012207031,
-      "sma50": 3893.4499951171874,
-      "sma200": 4311.52599609375,
-      "pctFromSma50": -5.613275964697717,
-      "pctFromSma200": -14.765679119800845,
+      "sma20": 3687.99501953125,
+      "sma50": 3893.037998046875,
+      "sma200": 4311.422996826172,
+      "pctFromSma50": -6.132433059695908,
+      "pctFromSma200": -15.241439971948555,
       "recentCross": null,
-      "rsi14": 43.247081206633325,
-      "dailyVol30": 0.019363557843828857,
-      "dailyVol90": 0.0156824529106001,
-      "slope20PctPerDay": 0.22501163817379347,
+      "rsi14": 42.10866075936281,
+      "dailyVol30": 0.019513868089040754,
+      "dailyVol90": 0.01574966565573657,
+      "slope20PctPerDay": 0.21822698583320682,
       "support": [
         3515.39990234375
       ],
@@ -814,18 +814,18 @@
     "silver": {
       "label": "Silver (COMEX SI=F)",
       "asOf": "2026-12-18",
-      "last": 42.724998474121094,
+      "last": 42.60499954223633,
       "trend": "downtrend",
-      "sma20": 43.20194931030274,
-      "sma50": 49.030359802246096,
-      "sma200": 63.78936477661133,
-      "pctFromSma50": -12.860116371889552,
-      "pctFromSma200": -33.02175272673915,
+      "sma20": 43.19594936370849,
+      "sma50": 49.0279598236084,
+      "sma200": 63.788764781951905,
+      "pctFromSma50": -13.100606887336209,
+      "pctFromSma200": -33.20924195997163,
       "recentCross": null,
-      "rsi14": 42.107021311734314,
-      "dailyVol30": 0.03467648053537988,
-      "dailyVol90": 0.027796745953722644,
-      "slope20PctPerDay": 0.13956544485444086,
+      "rsi14": 41.812600897629686,
+      "dailyVol30": 0.03470035231784178,
+      "dailyVol90": 0.02780869254479845,
+      "slope20PctPerDay": 0.13593490048403734,
       "support": [
         40.051998138427734
       ],
