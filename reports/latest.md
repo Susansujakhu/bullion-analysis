@@ -109,6 +109,6 @@ The ratio is the standard bullion yardstick, and locally it carries extra inform
 
 ---
 
-Generated 2026-12-20T11:05:58.469Z · flags: silver-premium-high
+Generated 2026-12-20T12:53:30.108Z · flags: silver-premium-high
 
 Information only, not investment advice. Dealer buy/sell spreads are not reflected in any figure here.
