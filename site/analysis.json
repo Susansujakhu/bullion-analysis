@@ -1,72 +1,72 @@
 {
-  "generatedAt": "2026-12-24T15:56:18.361Z",
+  "generatedAt": "2026-12-25T11:50:29.704Z",
   "asOf": {
-    "record": "2026-12-24",
-    "spot": "2026-12-24T15:56:10Z",
-    "fx": "2026-12-23",
-    "nepalMeasured": "2026-12-24",
+    "record": "2026-12-25",
+    "spot": "2026-12-25T11:50:12Z",
+    "fx": "2026-12-24",
+    "nepalMeasured": "2026-12-25",
     "staleDays": 0,
     "isLive": true
   },
   "international": {
-    "goldUsdPerOz": 3635.5,
-    "silverUsdPerOz": 42.64,
-    "goldUsdPerGram": 116.88,
-    "silverUsdPerGram": 1.371,
+    "goldUsdPerOz": 3636.99,
+    "silverUsdPerOz": 42.622,
+    "goldUsdPerGram": 116.93,
+    "silverUsdPerGram": 1.37,
     "source": "gold-api.com (spot)"
   },
   "fx": {
-    "usdNpr": 148.77,
-    "usdNprBuy": 148.17,
+    "usdNpr": 148.86,
+    "usdNprBuy": 148.26,
     "inrNpr": 1.6015,
     "source": "Nepal Rastra Bank (official)",
-    "asOf": "2026-12-23"
+    "asOf": "2026-12-24"
   },
   "metals": {
     "gold": {
       "metal": "gold",
       "label": "Gold",
-      "spotUsdPerOz": 3635.5,
+      "spotUsdPerOz": 3636.99,
       "parity": {
-        "nprPerTola": 202820,
-        "nprPer10g": 173888,
-        "nprPerGram": 17389
+        "nprPerTola": 203026,
+        "nprPer10g": 174065,
+        "nprPerGram": 17406
       },
       "buildUp": {
         "steps": [
           {
             "key": "parity",
             "label": "International value of 1 tola",
-            "amount": 202820,
+            "amount": 203026,
             "add": null
           },
           {
             "key": "handling",
             "label": "Freight, insurance, bank commission",
-            "amount": 204848,
-            "add": 2028
+            "amount": 205056,
+            "add": 2030
           },
           {
             "key": "duty",
             "label": "Customs duty",
-            "amount": 214179,
+            "amount": 214387,
             "add": 9331
           },
           {
             "key": "vat",
             "label": "VAT @ 13%",
-            "amount": 242023,
-            "add": 27843
+            "amount": 242258,
+            "add": 27870
           },
           {
             "key": "margin",
             "label": "Dealer margin",
-            "amount": 249283,
-            "add": 7261
+            "amount": 249525,
+            "add": 7268
           }
         ],
-        "expectedRetailNprPerTola": 249283,
-        "impliedMarkupPct": 22.91,
+        "expectedRetailNprPerTola": 249525,
+        "impliedMarkupPct": 22.9,
         "calibrated": false,
         "assumptionsUnverified": [
           {
@@ -87,132 +87,132 @@
         ]
       },
       "indicated": {
-        "nprPerTola": 248100,
-        "nprPer10g": 212709,
-        "nprPerGram": 21271,
-        "atMedianPremiumNprPerTola": 245691,
-        "usingPremiumPct": 22.33,
-        "lastPublishedNprPerTola": 248100,
+        "nprPerTola": 248400,
+        "nprPer10g": 212967,
+        "nprPerGram": 21297,
+        "atMedianPremiumNprPerTola": 245943,
+        "usingPremiumPct": 22.35,
+        "lastPublishedNprPerTola": 248400,
         "repriceGapPct": 0,
         "repriceGapNpr": 0
       },
       "measured": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "staleDays": 0,
         "isLive": true,
-        "actualNprPerTola": 248100,
-        "actualNprPer10g": 212705,
-        "actualNprPerGram": 21271,
-        "parityNprPerTola": 202820,
-        "premiumPct": 22.33,
-        "premiumNpr": 45280,
-        "percentile": 75.5,
-        "historyDays": 139,
-        "meanPct": 21.21,
+        "actualNprPerTola": 248400,
+        "actualNprPer10g": 212965,
+        "actualNprPerGram": 21297,
+        "parityNprPerTola": 203026,
+        "premiumPct": 22.35,
+        "premiumNpr": 45374,
+        "percentile": 75.7,
+        "historyDays": 140,
+        "meanPct": 21.22,
         "medianPct": 21.14,
         "sdPct": 1.68,
-        "vsExpectedRetailPct": -0.47,
+        "vsExpectedRetailPct": -0.45,
         "regimeShift": {
           "date": "2026-06-01",
           "stepPp": 9.4,
           "beforePct": 11.98,
           "afterPct": 21.33,
-          "rankedAgainstDaysSince": 139
+          "rankedAgainstDaysSince": 140
         }
       },
       "moves": [
         {
           "label": "1 day",
-          "from": "2026-12-23",
-          "spotPct": 1.584897646684058,
-          "fxPct": 0.452397029034457,
-          "nepalPct": 1.01791530944626,
-          "premiumPointChange": -1.2430752929436508,
+          "from": "2026-12-24",
+          "spotPct": 0.04098473387428303,
+          "fxPct": 0.0604960677555999,
+          "nepalPct": 0.12091898428052694,
+          "premiumPointChange": 0.02372338847751365,
           "attribution": {
-            "totalPct": 1.01791530944626,
-            "fromSpotPct": 1.584897646684058,
-            "fromFxPct": 0.452397029034457,
-            "fromPremiumPct": -1.0059824402047224,
+            "totalPct": 0.12091898428052694,
+            "fromSpotPct": 0.04098473387428303,
+            "fromFxPct": 0.0604960677555999,
+            "fromPremiumPct": 0.019393702804704205,
             "shares": {
-              "spot": 51.81249859859363,
-              "fx": 14.872760585935376,
-              "premium": 33.314740815471
+              "spot": 33.907915093766036,
+              "fx": 50.0453537657742,
+              "premium": 16.046731140459787
             }
           }
         },
         {
           "label": "1 week",
-          "from": "2026-12-17",
-          "spotPct": -1.0430560016549628,
-          "fxPct": 0.8678554478269707,
-          "nepalPct": -0.7202881152461038,
-          "premiumPointChange": -0.6604636220484146,
+          "from": "2026-12-18",
+          "spotPct": 0.0195254490853225,
+          "fxPct": 0.8195055875380941,
+          "nepalPct": -0.32102728731941976,
+          "premiumPointChange": -1.4240865130410896,
           "attribution": {
-            "totalPct": -0.7202881152461038,
-            "fromSpotPct": -1.0430560016549628,
-            "fromFxPct": 0.8678554478269707,
-            "fromPremiumPct": -0.5370248262133615,
+            "totalPct": -0.32102728731941976,
+            "fromSpotPct": 0.0195254490853225,
+            "fromFxPct": 0.8195055875380941,
+            "fromPremiumPct": -1.1505629150951435,
             "shares": {
-              "spot": 42.77779811315971,
-              "fx": 35.25377076984583,
-              "premium": 21.96843111699446
+              "spot": 0.9796438607967148,
+              "fx": 40.95321649451809,
+              "premium": 58.0671396446852
             }
           }
         },
         {
           "label": "1 month",
-          "from": "2026-11-24",
-          "spotPct": 2.099276837744868,
-          "fxPct": 0.12787723785165905,
-          "nepalPct": 0.08067769261799196,
-          "premiumPointChange": -2.6268463690126254,
+          "from": "2026-11-25",
+          "spotPct": 4.003145553331411,
+          "fxPct": -0.06713211600429814,
+          "nepalPct": 2.8997514498757315,
+          "premiumPointChange": -1.2289315693918361,
           "attribution": {
-            "totalPct": 0.08067769261799196,
-            "fromSpotPct": 2.099276837744868,
-            "fromFxPct": 0.12787723785165905,
-            "fromPremiumPct": -2.1022833550523257,
+            "totalPct": 2.8997514498757315,
+            "fromSpotPct": 4.003145553331411,
+            "fromFxPct": -0.06713211600429814,
+            "fromPremiumPct": -0.9944592658632567,
             "shares": {
-              "spot": 47.97985656676139,
-              "fx": 2.9513729162219935,
-              "premium": 49.06877051701662
+              "spot": 78.63264293221015,
+              "fx": 1.3453297938399875,
+              "premium": 20.02202727394986
             }
           }
         },
         {
           "label": "3 months",
           "from": "2026-09-25",
-          "spotPct": -15.868277330371194,
-          "fxPct": -3.2956318252730044,
-          "nepalPct": -16.912257200267923,
-          "premiumPointChange": 2.5450518535399276,
+          "spotPct": -15.833796167731185,
+          "fxPct": -3.237129485179402,
+          "nepalPct": -16.811788345612854,
+          "premiumPointChange": 2.5687752420174412,
           "attribution": {
-            "totalPct": -16.912257200267923,
-            "fromSpotPct": -15.868277330371194,
-            "fromFxPct": -3.2956318252730044,
-            "fromPremiumPct": 2.1247690818165132,
+            "totalPct": -16.811788345612854,
+            "fromSpotPct": -15.833796167731185,
+            "fromFxPct": -3.237129485179402,
+            "fromPremiumPct": 2.144574856022241,
             "shares": {
-              "spot": 76.00917257731601,
-              "fx": 14.74183503930952,
-              "premium": 9.248992383374464
+              "spot": 76.10364625079808,
+              "fx": 14.528237967304596,
+              "premium": 9.368115781897316
             }
           }
         },
         {
           "label": "1 year",
           "from": "2025-12-24",
-          "spotPct": -19.261348494270237,
-          "fxPct": 3.4921739130434837,
-          "nepalPct": -7.459903021260727,
-          "premiumPointChange": 11.872845009431732,
+          "spotPct": -19.22825797281692,
+          "fxPct": 3.5547826086956613,
+          "nepalPct": -7.348004475941816,
+          "premiumPointChange": 11.896568397909245,
           "attribution": {
-            "totalPct": -7.459903021260727,
-            "fromSpotPct": -19.261348494270237,
-            "fromFxPct": 3.4921739130434837,
-            "fromPremiumPct": 10.749289587270283,
+            "totalPct": -7.348004475941816,
+            "fromSpotPct": -19.22825797281692,
+            "fromFxPct": 3.5547826086956613,
+            "fromPremiumPct": 10.770767975351148,
             "shares": {
-              "spot": 61.06352132078724,
-              "fx": 9.796810652788455,
-              "premium": 29.139668026424314
+              "spot": 60.87899410674553,
+              "fx": 9.9583640101181,
+              "premium": 29.162641883136363
             }
           }
         }
@@ -2410,16 +2410,24 @@
           "parity": 202820,
           "actual": 248100,
           "premium": 22.33
+        },
+        {
+          "d": "2026-12-25",
+          "spot": 3636.99,
+          "fx": 148.86,
+          "parity": 203026,
+          "actual": 248400,
+          "premium": 22.35
         }
       ]
     },
     "silver": {
       "metal": "silver",
       "label": "Silver",
-      "spotUsdPerOz": 42.64,
+      "spotUsdPerOz": 42.622,
       "parity": {
         "nprPerTola": 2379,
-        "nprPer10g": 2039,
+        "nprPer10g": 2040,
         "nprPerGram": 204
       },
       "buildUp": {
@@ -2477,137 +2485,137 @@
         ]
       },
       "indicated": {
-        "nprPerTola": 3110,
-        "nprPer10g": 2666,
-        "nprPerGram": 267,
-        "atMedianPremiumNprPerTola": 3048,
-        "usingPremiumPct": 30.74,
-        "lastPublishedNprPerTola": 3110,
+        "nprPerTola": 3140,
+        "nprPer10g": 2692,
+        "nprPerGram": 269,
+        "atMedianPremiumNprPerTola": 3053,
+        "usingPremiumPct": 31.97,
+        "lastPublishedNprPerTola": 3140,
         "repriceGapPct": 0,
         "repriceGapNpr": 0
       },
       "measured": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "staleDays": 0,
         "isLive": true,
-        "actualNprPerTola": 3110,
-        "actualNprPer10g": 2666.5,
-        "actualNprPerGram": 267,
+        "actualNprPerTola": 3140,
+        "actualNprPer10g": 2692,
+        "actualNprPerGram": 269,
         "parityNprPerTola": 2379,
-        "premiumPct": 30.74,
-        "premiumNpr": 731,
-        "percentile": 69.1,
-        "historyDays": 139,
-        "meanPct": 28.82,
-        "medianPct": 28.15,
-        "sdPct": 3.54,
-        "vsExpectedRetailPct": -1.67,
+        "premiumPct": 31.97,
+        "premiumNpr": 761,
+        "percentile": 80.7,
+        "historyDays": 140,
+        "meanPct": 28.84,
+        "medianPct": 28.31,
+        "sdPct": 3.53,
+        "vsExpectedRetailPct": -0.74,
         "regimeShift": {
           "date": "2026-06-01",
           "stepPp": 11.4,
           "beforePct": 15.66,
           "afterPct": 27.05,
-          "rankedAgainstDaysSince": 139
+          "rankedAgainstDaysSince": 140
         }
       },
       "moves": [
         {
           "label": "1 day",
-          "from": "2026-12-23",
-          "spotPct": 3.961965134706813,
-          "fxPct": 0.452397029034457,
-          "nepalPct": 2.1346469622331776,
-          "premiumPointChange": -2.94106936325009,
+          "from": "2026-12-24",
+          "spotPct": -0.04221388367730006,
+          "fxPct": 0.0604960677555999,
+          "nepalPct": 0.9646302250803762,
+          "premiumPointChange": 1.2370290223348661,
           "attribution": {
-            "totalPct": 2.1346469622331776,
-            "fromSpotPct": 3.961965134706813,
-            "fromFxPct": 0.452397029034457,
-            "fromPremiumPct": -2.2001232593819364,
+            "totalPct": 0.9646302250803762,
+            "fromSpotPct": -0.04221388367730006,
+            "fromFxPct": 0.0604960677555999,
+            "fromPremiumPct": 0.9462008342018047,
             "shares": {
-              "spot": 59.21602176447443,
-              "fx": 6.879111677173774,
-              "premium": 33.90486655835181
+              "spot": 4.042575170401113,
+              "fx": 5.790378146755355,
+              "premium": 90.16704668284353
             }
           }
         },
         {
           "label": "1 week",
-          "from": "2026-12-17",
-          "spotPct": -1.4286374774608257,
-          "fxPct": 0.8678554478269707,
-          "nepalPct": -1.2698412698412653,
-          "premiumPointChange": -0.9225035770252141,
+          "from": "2026-12-18",
+          "spotPct": 0.6636593372853605,
+          "fxPct": 0.8195055875380941,
+          "nepalPct": 0.31948881789136685,
+          "premiumPointChange": -1.5380073139920505,
           "attribution": {
-            "totalPct": -1.2698412698412653,
-            "fromSpotPct": -1.4286374774608257,
-            "fromFxPct": 0.8678554478269707,
-            "fromPremiumPct": -0.7006768755129511,
+            "totalPct": 0.31948881789136685,
+            "fromSpotPct": 0.6636593372853605,
+            "fromFxPct": 0.8195055875380941,
+            "fromPremiumPct": -1.1519666152006836,
             "shares": {
-              "spot": 47.86584675672693,
-              "fx": 28.744349387749335,
-              "premium": 23.389803855523724
+              "spot": 25.09086093966176,
+              "fx": 30.958929489659404,
+              "premium": 43.95020957067884
             }
           }
         },
         {
           "label": "1 month",
-          "from": "2026-11-24",
-          "spotPct": 4.663721158566525,
-          "fxPct": 0.12787723785165905,
-          "nepalPct": -1.112877583465821,
-          "premiumPointChange": -7.814057857971758,
+          "from": "2026-11-25",
+          "spotPct": 8.163938586473796,
+          "fxPct": -0.06713211600429814,
+          "nepalPct": 3.289473684210531,
+          "premiumPointChange": -6.135348851510795,
           "attribution": {
-            "totalPct": -1.112877583465821,
-            "fromSpotPct": 4.663721158566525,
-            "fromFxPct": 0.12787723785165905,
-            "fromPremiumPct": -5.6398638400320555,
+            "totalPct": 3.289473684210531,
+            "fromSpotPct": 8.163938586473796,
+            "fromFxPct": -0.06713211600429814,
+            "fromPremiumPct": -4.4424028699482365,
             "shares": {
-              "spot": 43.44827123702337,
-              "fx": 1.2181234975475634,
-              "premium": 55.333605265429064
+              "spot": 62.98867554202803,
+              "fx": 0.5390035029130501,
+              "premium": 36.472320955058926
             }
           }
         },
         {
           "label": "3 months",
           "from": "2026-09-25",
-          "spotPct": -33.62907619269983,
-          "fxPct": -3.2956318252730044,
-          "nepalPct": -32.683982683982684,
-          "premiumPointChange": 6.083593517518903,
+          "spotPct": -33.657093937271384,
+          "fxPct": -3.237129485179402,
+          "nepalPct": -32.03463203463204,
+          "premiumPointChange": 7.320622539853769,
           "attribution": {
-            "totalPct": -32.683982683982684,
-            "fromSpotPct": -33.62907619269983,
-            "fromFxPct": -3.2956318252730044,
-            "fromPremiumPct": 4.880429968960809,
+            "totalPct": -32.03463203463204,
+            "fromSpotPct": -33.657093937271384,
+            "fromFxPct": -3.237129485179402,
+            "fromPremiumPct": 5.872809472241536,
             "shares": {
-              "spot": 83.47246030081592,
-              "fx": 6.824154251820201,
-              "premium": 9.703385447363875
+              "spot": 82.01607234317443,
+              "fx": 6.577309206618655,
+              "premium": 11.406618450206908
             }
           }
         },
         {
           "label": "1 year",
           "from": "2025-12-24",
-          "spotPct": -39.96987230927343,
-          "fxPct": 3.4921739130434837,
-          "nepalPct": -29.63800904977375,
-          "premiumPointChange": 15.302020263220296,
+          "spotPct": -39.995213357548124,
+          "fxPct": 3.5547826086956613,
+          "nepalPct": -28.959276018099544,
+          "premiumPointChange": 16.539049285555162,
           "attribution": {
-            "totalPct": -29.63800904977375,
-            "fromSpotPct": -39.96987230927343,
-            "fromFxPct": 3.4921739130434837,
-            "fromPremiumPct": 13.256032291229403,
+            "totalPct": -28.959276018099544,
+            "fromSpotPct": -39.995213357548124,
+            "fromFxPct": 3.5547826086956613,
+            "fromPremiumPct": 14.327661813552872,
             "shares": {
-              "spot": 76.26670649289967,
-              "fx": 5.1299142872670425,
-              "premium": 18.603379219833283
+              "spot": 75.15667846063424,
+              "fx": 5.140065096766663,
+              "premium": 19.703256442599102
             }
           }
         }
       ],
-      "verdict": "neutral",
+      "verdict": "local-expensive",
       "series": [
         {
           "d": "2025-11-12",
@@ -4800,18 +4808,26 @@
           "parity": 2379,
           "actual": 3110,
           "premium": 30.74
+        },
+        {
+          "d": "2026-12-25",
+          "spot": 42.622,
+          "fx": 148.86,
+          "parity": 2379,
+          "actual": 3140,
+          "premium": 31.97
         }
       ]
     }
   },
   "ratio": {
-    "worldNow": 85.26,
-    "nepalNow": 79.77,
-    "worldMedian": 67.34,
-    "nepalMedian": 63.78,
+    "worldNow": 85.33,
+    "nepalNow": 79.11,
+    "worldMedian": 67.38,
+    "nepalMedian": 63.8,
     "worldPercentile": 95.6,
-    "n": 274,
-    "localSilverRichnessPct": 6.88,
+    "n": 275,
+    "localSilverRichnessPct": 7.87,
     "history": [
       {
         "d": "2025-11-12",
@@ -6182,6 +6198,11 @@
         "d": "2026-12-24",
         "world": 85.26,
         "nepal": 79.77
+      },
+      {
+        "d": "2026-12-25",
+        "world": 85.33,
+        "nepal": 79.11
       }
     ]
   },
@@ -6192,13 +6213,13 @@
     },
     "pollSeconds": 60,
     "staleAfterSeconds": 420,
-    "usdNpr": 148.77,
+    "usdNpr": 148.86,
     "constants": {
       "gramsPerTroyOunce": 31.1034768,
       "gramsPerTola": 11.6638038
     },
     "gold": {
-      "measuredMarkupPct": 22.33,
+      "measuredMarkupPct": 22.35,
       "ladder": {
         "customsDutyNprPer10g": 8000,
         "vatRate": 0.13,
@@ -6206,12 +6227,12 @@
         "dealerMarginRate": 0.03
       },
       "ladderIsCalibrated": false,
-      "lastPublishedNprPerTola": 248100,
-      "lastPublishedDate": "2026-12-24",
-      "baselineSpotUsdOz": 3635.5
+      "lastPublishedNprPerTola": 248400,
+      "lastPublishedDate": "2026-12-25",
+      "baselineSpotUsdOz": 3636.99
     },
     "silver": {
-      "measuredMarkupPct": 30.74,
+      "measuredMarkupPct": 31.97,
       "ladder": {
         "customsDutyNprPer10g": 270,
         "vatRate": 0.13,
@@ -6219,15 +6240,15 @@
         "dealerMarginRate": 0.03
       },
       "ladderIsCalibrated": true,
-      "lastPublishedNprPerTola": 3110,
-      "lastPublishedDate": "2026-12-24",
-      "baselineSpotUsdOz": 42.64
+      "lastPublishedNprPerTola": 3140,
+      "lastPublishedDate": "2026-12-25",
+      "baselineSpotUsdOz": 42.622
     }
   },
   "parity": {
-    "nprPerTola": 202820,
-    "nprPer10g": 173888,
-    "nprPerGram": 17389,
+    "nprPerTola": 203026,
+    "nprPer10g": 174065,
+    "nprPerGram": 17406,
     "silverNprPerTola": 2379
   },
   "buildUp": {
@@ -6235,36 +6256,36 @@
       {
         "key": "parity",
         "label": "International value of 1 tola",
-        "amount": 202820,
+        "amount": 203026,
         "add": null
       },
       {
         "key": "handling",
         "label": "Freight, insurance, bank commission",
-        "amount": 204848,
-        "add": 2028
+        "amount": 205056,
+        "add": 2030
       },
       {
         "key": "duty",
         "label": "Customs duty",
-        "amount": 214179,
+        "amount": 214387,
         "add": 9331
       },
       {
         "key": "vat",
         "label": "VAT @ 13%",
-        "amount": 242023,
-        "add": 27843
+        "amount": 242258,
+        "add": 27870
       },
       {
         "key": "margin",
         "label": "Dealer margin",
-        "amount": 249283,
-        "add": 7261
+        "amount": 249525,
+        "add": 7268
       }
     ],
-    "expectedRetailNprPerTola": 249283,
-    "impliedMarkupPct": 22.91,
+    "expectedRetailNprPerTola": 249525,
+    "impliedMarkupPct": 22.9,
     "calibrated": false,
     "assumptionsUnverified": [
       {
@@ -6339,135 +6360,135 @@
     ]
   },
   "indicated": {
-    "nprPerTola": 248100,
-    "nprPer10g": 212709,
-    "nprPerGram": 21271,
-    "atMedianPremiumNprPerTola": 245691,
-    "usingPremiumPct": 22.33,
-    "lastPublishedNprPerTola": 248100,
+    "nprPerTola": 248400,
+    "nprPer10g": 212967,
+    "nprPerGram": 21297,
+    "atMedianPremiumNprPerTola": 245943,
+    "usingPremiumPct": 22.35,
+    "lastPublishedNprPerTola": 248400,
     "repriceGapPct": 0,
     "repriceGapNpr": 0,
-    "silverNprPerTola": 3110
+    "silverNprPerTola": 3140
   },
   "measured": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "staleDays": 0,
     "isLive": true,
-    "actualNprPerTola": 248100,
-    "actualNprPer10g": 212705,
-    "actualNprPerGram": 21271,
-    "parityNprPerTola": 202820,
-    "premiumPct": 22.33,
-    "premiumNpr": 45280,
-    "percentile": 75.5,
-    "historyDays": 139,
-    "meanPct": 21.21,
+    "actualNprPerTola": 248400,
+    "actualNprPer10g": 212965,
+    "actualNprPerGram": 21297,
+    "parityNprPerTola": 203026,
+    "premiumPct": 22.35,
+    "premiumNpr": 45374,
+    "percentile": 75.7,
+    "historyDays": 140,
+    "meanPct": 21.22,
     "medianPct": 21.14,
     "sdPct": 1.68,
-    "vsExpectedRetailPct": -0.47,
+    "vsExpectedRetailPct": -0.45,
     "regimeShift": {
       "date": "2026-06-01",
       "stepPp": 9.4,
       "beforePct": 11.98,
       "afterPct": 21.33,
-      "rankedAgainstDaysSince": 139
+      "rankedAgainstDaysSince": 140
     },
-    "silverNprPerTola": 3110,
-    "silverPremiumPct": 30.74
+    "silverNprPerTola": 3140,
+    "silverPremiumPct": 31.97
   },
   "moves": [
     {
       "label": "1 day",
-      "from": "2026-12-23",
-      "spotPct": 1.584897646684058,
-      "fxPct": 0.452397029034457,
-      "nepalPct": 1.01791530944626,
-      "premiumPointChange": -1.2430752929436508,
+      "from": "2026-12-24",
+      "spotPct": 0.04098473387428303,
+      "fxPct": 0.0604960677555999,
+      "nepalPct": 0.12091898428052694,
+      "premiumPointChange": 0.02372338847751365,
       "attribution": {
-        "totalPct": 1.01791530944626,
-        "fromSpotPct": 1.584897646684058,
-        "fromFxPct": 0.452397029034457,
-        "fromPremiumPct": -1.0059824402047224,
+        "totalPct": 0.12091898428052694,
+        "fromSpotPct": 0.04098473387428303,
+        "fromFxPct": 0.0604960677555999,
+        "fromPremiumPct": 0.019393702804704205,
         "shares": {
-          "spot": 51.81249859859363,
-          "fx": 14.872760585935376,
-          "premium": 33.314740815471
+          "spot": 33.907915093766036,
+          "fx": 50.0453537657742,
+          "premium": 16.046731140459787
         }
       }
     },
     {
       "label": "1 week",
-      "from": "2026-12-17",
-      "spotPct": -1.0430560016549628,
-      "fxPct": 0.8678554478269707,
-      "nepalPct": -0.7202881152461038,
-      "premiumPointChange": -0.6604636220484146,
+      "from": "2026-12-18",
+      "spotPct": 0.0195254490853225,
+      "fxPct": 0.8195055875380941,
+      "nepalPct": -0.32102728731941976,
+      "premiumPointChange": -1.4240865130410896,
       "attribution": {
-        "totalPct": -0.7202881152461038,
-        "fromSpotPct": -1.0430560016549628,
-        "fromFxPct": 0.8678554478269707,
-        "fromPremiumPct": -0.5370248262133615,
+        "totalPct": -0.32102728731941976,
+        "fromSpotPct": 0.0195254490853225,
+        "fromFxPct": 0.8195055875380941,
+        "fromPremiumPct": -1.1505629150951435,
         "shares": {
-          "spot": 42.77779811315971,
-          "fx": 35.25377076984583,
-          "premium": 21.96843111699446
+          "spot": 0.9796438607967148,
+          "fx": 40.95321649451809,
+          "premium": 58.0671396446852
         }
       }
     },
     {
       "label": "1 month",
-      "from": "2026-11-24",
-      "spotPct": 2.099276837744868,
-      "fxPct": 0.12787723785165905,
-      "nepalPct": 0.08067769261799196,
-      "premiumPointChange": -2.6268463690126254,
+      "from": "2026-11-25",
+      "spotPct": 4.003145553331411,
+      "fxPct": -0.06713211600429814,
+      "nepalPct": 2.8997514498757315,
+      "premiumPointChange": -1.2289315693918361,
       "attribution": {
-        "totalPct": 0.08067769261799196,
-        "fromSpotPct": 2.099276837744868,
-        "fromFxPct": 0.12787723785165905,
-        "fromPremiumPct": -2.1022833550523257,
+        "totalPct": 2.8997514498757315,
+        "fromSpotPct": 4.003145553331411,
+        "fromFxPct": -0.06713211600429814,
+        "fromPremiumPct": -0.9944592658632567,
         "shares": {
-          "spot": 47.97985656676139,
-          "fx": 2.9513729162219935,
-          "premium": 49.06877051701662
+          "spot": 78.63264293221015,
+          "fx": 1.3453297938399875,
+          "premium": 20.02202727394986
         }
       }
     },
     {
       "label": "3 months",
       "from": "2026-09-25",
-      "spotPct": -15.868277330371194,
-      "fxPct": -3.2956318252730044,
-      "nepalPct": -16.912257200267923,
-      "premiumPointChange": 2.5450518535399276,
+      "spotPct": -15.833796167731185,
+      "fxPct": -3.237129485179402,
+      "nepalPct": -16.811788345612854,
+      "premiumPointChange": 2.5687752420174412,
       "attribution": {
-        "totalPct": -16.912257200267923,
-        "fromSpotPct": -15.868277330371194,
-        "fromFxPct": -3.2956318252730044,
-        "fromPremiumPct": 2.1247690818165132,
+        "totalPct": -16.811788345612854,
+        "fromSpotPct": -15.833796167731185,
+        "fromFxPct": -3.237129485179402,
+        "fromPremiumPct": 2.144574856022241,
         "shares": {
-          "spot": 76.00917257731601,
-          "fx": 14.74183503930952,
-          "premium": 9.248992383374464
+          "spot": 76.10364625079808,
+          "fx": 14.528237967304596,
+          "premium": 9.368115781897316
         }
       }
     },
     {
       "label": "1 year",
       "from": "2025-12-24",
-      "spotPct": -19.261348494270237,
-      "fxPct": 3.4921739130434837,
-      "nepalPct": -7.459903021260727,
-      "premiumPointChange": 11.872845009431732,
+      "spotPct": -19.22825797281692,
+      "fxPct": 3.5547826086956613,
+      "nepalPct": -7.348004475941816,
+      "premiumPointChange": 11.896568397909245,
       "attribution": {
-        "totalPct": -7.459903021260727,
-        "fromSpotPct": -19.261348494270237,
-        "fromFxPct": 3.4921739130434837,
-        "fromPremiumPct": 10.749289587270283,
+        "totalPct": -7.348004475941816,
+        "fromSpotPct": -19.22825797281692,
+        "fromFxPct": 3.5547826086956613,
+        "fromPremiumPct": 10.770767975351148,
         "shares": {
-          "spot": 61.06352132078724,
-          "fx": 9.796810652788455,
-          "premium": 29.139668026424314
+          "spot": 60.87899410674553,
+          "fx": 9.9583640101181,
+          "premium": 29.162641883136363
         }
       }
     }
@@ -8938,11 +8959,20 @@
       "actual": 248100,
       "premium": 22.33,
       "silver": 3110
+    },
+    {
+      "d": "2026-12-25",
+      "spot": 3636.99,
+      "fx": 148.86,
+      "parity": 203026,
+      "actual": 248400,
+      "premium": 22.35,
+      "silver": 3140
     }
   ],
   "verdict": "neutral",
-  "headline": "Nepali markups on 2026-12-24 — gold +22.33% (76th pctile), silver +30.74% (69th pctile). Both near their own normal.",
+  "headline": "Nepali markups on 2026-12-25 — gold +22.35% (76th pctile), silver +31.97% (81st pctile). Silver is dear by local standards.",
   "flags": [
-    "silver-big-daily-move"
+    "silver-premium-high"
   ]
 }
