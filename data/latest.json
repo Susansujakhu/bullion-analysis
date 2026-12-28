@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T14:47:15.527Z",
+  "generatedAt": "2026-12-28T17:17:09.658Z",
   "record": {
     "d": "2026-12-28",
-    "fetchedAt": "2026-12-28T14:47:15.515Z",
+    "fetchedAt": "2026-12-28T17:17:09.647Z",
     "spot": {
-      "xauUsdOz": 3585.89,
-      "xagUsdOz": 41.758,
-      "asOf": "2026-12-28T14:46:52Z",
+      "xauUsdOz": 3590.08,
+      "xagUsdOz": 41.8,
+      "asOf": "2026-12-28T17:16:52Z",
       "src": "gold-api.com (spot)"
     },
     "fx": {
