@@ -109,6 +109,6 @@ The ratio is the standard bullion yardstick, and locally it carries extra inform
 
 ---
 
-Generated 2027-01-01T13:15:47.609Z · flags: none
+Generated 2027-01-01T13:55:34.988Z · flags: none
 
 Information only, not investment advice. Dealer buy/sell spreads are not reflected in any figure here.
