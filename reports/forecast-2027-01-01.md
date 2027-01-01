@@ -169,6 +169,6 @@ Deviation from each observation's own trailing median, in percentage points.
 
 ---
 
-Generated 2027-01-01T13:55:35.553Z · horizon 5 sessions
+Generated 2027-01-01T15:25:03.018Z · horizon 5 sessions
 
 **Information only. Not investment advice.** This is a statistical description of published prices, not a recommendation to buy or sell anything. Dealer buy/sell spreads alone exceed most of the moves projected here, and bullion in Nepal is a hold-for-years asset rather than a weekly trade.
